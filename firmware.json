@@ -165,13 +165,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:45",
-                "checked_epoch": 1797272265.424172,
+                "checked_at": "2026-12-16 00:21:54",
+                "checked_epoch": 1797351714.8202407,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F7110_5_20260824075011_tg23z9izkj_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -602,10 +602,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.5802,
+                "seconds": 3.2831,
                 "resumed": true,
-                "candidates_total": 10000000,
-                "candidates_per_second": 1396552,
+                "candidates_total": 15000000,
+                "candidates_per_second": 1522937,
                 "target_count": 559,
                 "matched_count": 139
             },
@@ -1115,19 +1115,20 @@
                 "6f48a2340f3d872d5bf21d41ac6bfca0": "F7210ZCUAIZJA/F7210ZACAIZJA/F7210ZCUAIZJA",
                 "2266da7a88e0bcba32f81d1ca5a127ef": "F7210ZCUAIZJA/F7210CHCAIZJA/F7210ZCUAIZJA",
                 "fdcbf314ea9051512ba4648e63e97e6b": "F7210ZCSAIZK1/F7210ZACAIZK1/F7210ZCSAIZK1",
-                "014bd6fa88630c468d2dd07cb472ab09": "F7210ZCSAIZK1/F7210CHCAIZK1/F7210ZCSAIZK1"
+                "014bd6fa88630c468d2dd07cb472ab09": "F7210ZCSAIZK1/F7210CHCAIZK1/F7210ZCSAIZK1",
+                "fdbc044a7e5daa6d64bd950936b5caca": "F7210ZCSAIZL2/F7210CHCAIZL2/F7210ZCSAIZL2"
             },
             "大版本测试版": "暂无大版本测试版",
             "最新正式版": "F7210ZCSAIZK1/F7210CHCAIZK1/F7210ZCSAIZK1",
-            "最新版本号说明": "暂无",
-            "解密百分比": "90.75%",
-            "最新测试版上传时间": "2026-12-15 02:23:22",
+            "最新版本号说明": "2026年12月第2个常规更新测试版",
+            "解密百分比": "90.54%",
+            "最新测试版上传时间": "2026-12-16 00:27:07",
             "正式版安卓版本": "16",
-            "测试版安卓版本": "暂无测试版",
+            "测试版安卓版本": "16",
             "地区": "国行",
             "机型": "Z Flip4",
-            "解密数量": 355,
-            "常规更新测试版": "暂无常规测试版",
+            "解密数量": 356,
+            "常规更新测试版": "F7210ZCSAIZL2/F7210CHCAIZL2/F7210ZCSAIZL2",
             "最新固件下载": {
                 "status": "available",
                 "source": "samsung_fus",
@@ -1140,13 +1141,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:45",
-                "checked_epoch": 1797272265.43951,
+                "checked_at": "2026-12-16 00:21:54",
+                "checked_epoch": 1797351714.823821,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F7210_5_20261125173950_57c3vj3cxp_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -1168,6 +1169,7 @@
                 "9979372021554baa769bc814298b8945",
                 "99fdce54ae25627920a0e060a73ab4ef",
                 "9b0ba1415a084f85eef231db5c4bfccb",
+                "9ebbf0f49fef98ad28207cac73b3ba62",
                 "a23ea38b0d5edf1e6560ab9c2729870b",
                 "a6397ffe50a75a7820f505181b50c7b5",
                 "a6c7fe9714347ebb240b41c0308cc519",
@@ -1193,15 +1195,15 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.511,
+                "seconds": 3.2311,
                 "resumed": false,
                 "candidates_total": 5000000,
-                "candidates_per_second": 1424098,
-                "target_count": 389,
-                "matched_count": 353
+                "candidates_per_second": 1547470,
+                "target_count": 391,
+                "matched_count": 354
             },
-            "服务器固件数量": 389,
-            "当前已解密数量": 353,
+            "服务器固件数量": 391,
+            "当前已解密数量": 354,
             "当前服务器版本号": {
                 "9afd99b85c8e4ea68210f9c82ae7f9fa": "F7210ZCU0AVE7/F7210CHC0AVE7/F7210ZCU0AVE7",
                 "2671853eacefb1ee19d799835fa2ee4c": "F7210ZCU0AVE9/F7210CHC0AVE9/F7210ZCU0AVE9",
@@ -1555,11 +1557,12 @@
                 "6f48a2340f3d872d5bf21d41ac6bfca0": "F7210ZCUAIZJA/F7210ZACAIZJA/F7210ZCUAIZJA",
                 "2266da7a88e0bcba32f81d1ca5a127ef": "F7210ZCUAIZJA/F7210CHCAIZJA/F7210ZCUAIZJA",
                 "fdcbf314ea9051512ba4648e63e97e6b": "F7210ZCSAIZK1/F7210ZACAIZK1/F7210ZCSAIZK1",
-                "014bd6fa88630c468d2dd07cb472ab09": "F7210ZCSAIZK1/F7210CHCAIZK1/F7210ZCSAIZK1"
+                "014bd6fa88630c468d2dd07cb472ab09": "F7210ZCSAIZK1/F7210CHCAIZK1/F7210ZCSAIZK1",
+                "fdbc044a7e5daa6d64bd950936b5caca": "F7210ZCSAIZL2/F7210CHCAIZL2/F7210ZCSAIZL2"
             },
             "最新服务器正式版": "F7210ZCSAIZK1/F7210CHCAIZK1/F7210ZCSAIZK1",
             "正式版来源": "FOTA",
-            "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
+            "测试版安卓版本依据": "根据 FOTA 正式版同代分支推断，非测试服务器确认",
             "已记录FUS领先版本": "",
             "正式版首次发现时间": "2026-12-15 02:18:05"
         }
@@ -1778,8 +1781,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:45",
-                "checked_epoch": 1797272265.4643157,
+                "checked_at": "2026-12-16 00:21:54",
+                "checked_epoch": 1797351714.8219478,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F7310_15_20261120032540_qkh71jfar7_fac.zip.enc4",
@@ -1969,7 +1972,7 @@
                 "bb90d2c49a042546f432376e36ee6567": "F7310TBS9GZK2/F7310ZAC9GZK2/F7310ZCS9GZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -2022,12 +2025,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4652,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1442926,
+                "status": "exhausted",
+                "candidates": 2354864,
+                "seconds": 1.5523,
+                "resumed": true,
+                "candidates_total": 7354864,
+                "candidates_per_second": 1517050,
                 "target_count": 224,
                 "matched_count": 182
             },
@@ -2177,8 +2180,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:45",
-                "checked_epoch": 1797272265.412765,
+                "checked_at": "2026-12-16 00:21:54",
+                "checked_epoch": 1797351714.836809,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F7410_4_20261119203351_i86hj05h4x_fac.zip.enc4",
@@ -2291,7 +2294,7 @@
                 "3b084074d2f1814f4d688c6b3073ba8d": "F7410ZCS4DZK2/F7410CHC4DZK2/F7410ZCS4DZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -2309,12 +2312,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2665985,
+                "seconds": 1.6999,
                 "resumed": false,
                 "candidates_total": 2665985,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1568362,
                 "target_count": 112,
                 "matched_count": 105
             },
@@ -2473,8 +2476,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:46",
-                "checked_epoch": 1797272266.064908,
+                "checked_at": "2026-12-16 00:21:55",
+                "checked_epoch": 1797351715.4173322,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F7610_2_20261119044740_hy2ew2da9s_fac.zip.enc4",
@@ -2531,7 +2534,6 @@
                 "e7262b9205c54cef4b98bb57b640b0e8": "F7610ZCS5AYJ4/F7610CHC5AYJ4/F7610ZCS5AYI5",
                 "6bd65e3721a17ab7fa14af8a487bf442": "F7610ZCU6AYK9/F7610CHC6AYK9/F7610ZCU6AYJ7",
                 "60560c4495f56c9a9b750a7ed6e7c06c": "F7610ZCS6AYKF/F7610CHC6AYKF/F7610ZCS6AYKF",
-                "dae02943105da81226d1b88d9a3ab496": "F7610ZCU6BYLB/F7610CHC6BYLB/F7610ZCU6BYLB",
                 "d3aea83867b1dd43bace95f6bb31db2d": "F7610ZCU6BYLD/F7610CHC6BYLD/F7610ZCU6BYLD",
                 "5e4787a87a35b8cc2b72a4812f9abfb0": "F7610ZCU6BYLJ/F7610CHC6BYLJ/F7610ZCU6BYLJ",
                 "c4312d679f604b50021c43edd282916e": "F7610ZCU6BYLL/F7610CHC6BYLL/F7610ZCU6BYLL",
@@ -2579,7 +2581,7 @@
                 "c30d8ed22d80881c7bd20d33b3bcdaac": "F7610ZCSEBZK5/F7610CHCEBZK5/F7610ZCSEBZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -2595,11 +2597,11 @@
                 "resumed": false,
                 "candidates_total": 0,
                 "candidates_per_second": 0,
-                "target_count": 97,
-                "matched_count": 97
+                "target_count": 96,
+                "matched_count": 96
             },
-            "服务器固件数量": 97,
-            "当前已解密数量": 97,
+            "服务器固件数量": 96,
+            "当前已解密数量": 96,
             "最新服务器正式版": "F7610ZCSEBZK5/F7610CHCEBZK5/F7610ZCSEBZK1",
             "正式版来源": "FOTA",
             "正式版首次发现时间": "2026-12-01 19:25:09",
@@ -2756,8 +2758,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:46",
-                "checked_epoch": 1797272266.0686927,
+                "checked_at": "2026-12-16 00:21:55",
+                "checked_epoch": 1797351715.4340534,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F7660_2_20261119043230_6y8vsq34xl_fac.zip.enc4",
@@ -2869,7 +2871,7 @@
                 "33d48c0fbd96a3ddb859ae625dec4de0": "F7660ZCSEBZK5/F7660CHCEBZK5/F7660ZCSEBZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -2900,7 +2902,7 @@
         "CHC": {
             "机型": "Z Flip8",
             "地区": "国行",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -2946,8 +2948,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:46",
-                "checked_epoch": 1797272266.1148562,
+                "checked_at": "2026-12-16 00:21:55",
+                "checked_epoch": 1797351715.4592822,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F7760_1_20261116173651_i74qjb3gwq_fac.zip.enc4",
@@ -3304,13 +3306,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:46",
-                "checked_epoch": 1797272266.0670004,
+                "checked_at": "2026-12-16 00:21:55",
+                "checked_epoch": 1797351715.421985,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F9260_15_20260824102751_i0ejbi79qt_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -3382,10 +3384,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4676,
+                "seconds": 3.2305,
                 "resumed": true,
-                "candidates_total": 10000000,
-                "candidates_per_second": 1441924,
+                "candidates_total": 15000000,
+                "candidates_per_second": 1547765,
                 "target_count": 381,
                 "matched_count": 320
             },
@@ -3937,19 +3939,20 @@
                 "d1d799c308c982b6e1849b3fb99cce82": "F9360ZCUAIZJ8/F9360CHCAIZJ8/F9360ZCUAIZJ8",
                 "aa12d0fd1d2bdc8ff9cadcd3c755f056": "F9360ZCUAIZJ9/F9360CHCAIZJ9/F9360ZCUAIZJ9",
                 "dbddfbdf21caf0eee8e41fabbe04717f": "F9360ZCUAIZJA/F9360CHCAIZJA/F9360ZCUAIZJA",
-                "ba01f1661bff312e9efe9d70ae86c2be": "F9360ZCSAIZK1/F9360CHCAIZK1/F9360ZCSAIZK1"
+                "ba01f1661bff312e9efe9d70ae86c2be": "F9360ZCSAIZK1/F9360CHCAIZK1/F9360ZCSAIZK1",
+                "8f902e754460cd75ba1000f6b88836c3": "F9360ZCSAIZL2/F9360CHCAIZL2/F9360ZCSAIZL2"
             },
             "大版本测试版": "暂无大版本测试版",
             "最新正式版": "F9360ZCSAIZK1/F9360CHCAIZK1/F9360ZCSAIZK1",
-            "最新版本号说明": "暂无",
-            "解密百分比": "95.54%",
-            "最新测试版上传时间": "2026-11-26 01:49:10",
+            "最新版本号说明": "2026年12月第2个常规更新测试版",
+            "解密百分比": "95.56%",
+            "最新测试版上传时间": "2026-12-16 00:27:07",
             "正式版安卓版本": "16",
-            "测试版安卓版本": "暂无测试版",
+            "测试版安卓版本": "16",
             "地区": "国行",
             "机型": "Z Fold4",
-            "解密数量": 216,
-            "常规更新测试版": "暂无常规测试版",
+            "解密数量": 217,
+            "常规更新测试版": "F9360ZCSAIZL2/F9360CHCAIZL2/F9360ZCSAIZL2",
             "最新固件下载": {
                 "status": "available",
                 "source": "samsung_fus",
@@ -3962,13 +3965,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:46",
-                "checked_epoch": 1797272266.679131,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.025488,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F9360_5_20261125180341_nag0illgzb_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -3989,15 +3992,15 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4742,
+                "seconds": 3.1102,
                 "resumed": false,
                 "candidates_total": 5000000,
-                "candidates_per_second": 1439178,
-                "target_count": 224,
-                "matched_count": 214
+                "candidates_per_second": 1607619,
+                "target_count": 225,
+                "matched_count": 215
             },
-            "服务器固件数量": 224,
-            "当前已解密数量": 214,
+            "服务器固件数量": 225,
+            "当前已解密数量": 215,
             "当前服务器版本号": {
                 "02d5765a530110b11ec43e38829e1169": "F9360ZCU0AVE7/F9360CHC0AVE7/F9360ZCU0AVE7",
                 "025cd431d3190baea22ca14a40098d38": "F9360ZCU0AVE9/F9360CHC0AVE9/F9360ZCU0AVE9",
@@ -4212,11 +4215,12 @@
                 "d1d799c308c982b6e1849b3fb99cce82": "F9360ZCUAIZJ8/F9360CHCAIZJ8/F9360ZCUAIZJ8",
                 "aa12d0fd1d2bdc8ff9cadcd3c755f056": "F9360ZCUAIZJ9/F9360CHCAIZJ9/F9360ZCUAIZJ9",
                 "dbddfbdf21caf0eee8e41fabbe04717f": "F9360ZCUAIZJA/F9360CHCAIZJA/F9360ZCUAIZJA",
-                "ba01f1661bff312e9efe9d70ae86c2be": "F9360ZCSAIZK1/F9360CHCAIZK1/F9360ZCSAIZK1"
+                "ba01f1661bff312e9efe9d70ae86c2be": "F9360ZCSAIZK1/F9360CHCAIZK1/F9360ZCSAIZK1",
+                "8f902e754460cd75ba1000f6b88836c3": "F9360ZCSAIZL2/F9360CHCAIZL2/F9360ZCSAIZL2"
             },
             "最新服务器正式版": "F9360ZCSAIZK1/F9360CHCAIZK1/F9360ZCSAIZK1",
             "正式版来源": "FOTA",
-            "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
+            "测试版安卓版本依据": "根据 FOTA 正式版同代分支推断，非测试服务器确认",
             "已记录FUS领先版本": "",
             "正式版首次发现时间": "2026-12-15 02:18:05"
         }
@@ -4425,8 +4429,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:46",
-                "checked_epoch": 1797272266.6733189,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.0545986,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F9460_14_20261120045011_c9avu0diyp_fac.zip.enc4",
@@ -4598,7 +4602,7 @@
                 "d3bc0243879bbfefa27331ff1d9988e1": "F9460TBS9GZK2/F9460ZAC9GZK2/F9460ZCS9GZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -4656,12 +4660,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.5251,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1418401,
+                "status": "exhausted",
+                "candidates": 2354864,
+                "seconds": 1.5762,
+                "resumed": true,
+                "candidates_total": 7354864,
+                "candidates_per_second": 1494037,
                 "target_count": 211,
                 "matched_count": 164
             },
@@ -4808,8 +4812,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:46",
-                "checked_epoch": 1797272266.6920435,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.07938,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F9560_4_20261119204151_5y2xasq18t_fac.zip.enc4",
@@ -4914,7 +4918,7 @@
                 "dcfcbc20989844d18fad206880f9ae59": "F9560ZCS4DZK2/F9560CHC4DZK2/F9560ZCS4DZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -4932,12 +4936,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2665953,
+                "seconds": 1.6497,
                 "resumed": false,
                 "candidates_total": 2665953,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1615987,
                 "target_count": 104,
                 "matched_count": 97
             },
@@ -5093,8 +5097,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.0750139,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.061998,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F9660_2_20261119044941_0cvhhjbg15_fac.zip.enc4",
@@ -5201,7 +5205,7 @@
                 "9facdb57bdb77c0879573e232911d357": "F9660ZCSEBZK5/F9660CHCEBZK5/F9660ZCSEBZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -5232,7 +5236,7 @@
         "CHC": {
             "机型": "Z Fold8 Ultra",
             "地区": "国行",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -5278,8 +5282,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.331397,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.61574,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-F9760_1_20261116150700_ri8gdsku2k_fac.zip.enc4",
@@ -5510,13 +5514,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.338865,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.6292276,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9810_5_20260514083311_tsu3reagv2_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -5589,10 +5593,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.5356,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1414197,
+                "seconds": 3.1214,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1601829,
                 "target_count": 256,
                 "matched_count": 194
             },
@@ -6069,13 +6073,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.3095515,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.6537216,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9810_5_20260514085651_66q5wb5d2h_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -6106,10 +6110,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.5131,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1423229,
+                "seconds": 3.2686,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1529712,
                 "target_count": 264,
                 "matched_count": 244
             },
@@ -6544,13 +6548,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.9000423,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.2106814,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9860_14_20260514084242_95bg91vgwt_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -6864,10 +6868,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4593,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1445365,
+                "seconds": 3.0524,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1638069,
                 "target_count": 453,
                 "matched_count": 150
             },
@@ -7254,13 +7258,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.7220876,
+                "checked_at": "2026-12-16 00:21:56",
+                "checked_epoch": 1797351716.6810238,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9860_14_20260514085132_ukc5nzyhp3_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -7544,10 +7548,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4549,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1447209,
+                "seconds": 3.2417,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1542393,
                 "target_count": 471,
                 "matched_count": 198
             },
@@ -7901,13 +7905,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.9386437,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.2259557,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9880_5_20260514084041_0wqghg776a_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -8050,12 +8054,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.479,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1437183,
+                "status": "exhausted",
+                "candidates": 2720008,
+                "seconds": 1.702,
+                "resumed": true,
+                "candidates_total": 7720008,
+                "candidates_per_second": 1598167,
                 "target_count": 249,
                 "matched_count": 115
             },
@@ -8333,13 +8337,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:47",
-                "checked_epoch": 1797272267.9366765,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.2151375,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9880_5_20260514085711_qokav6mck0_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -8486,12 +8490,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4945,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1430836,
+                "status": "exhausted",
+                "candidates": 2720168,
+                "seconds": 1.7298,
+                "resumed": true,
+                "candidates_total": 7720168,
+                "candidates_per_second": 1572490,
                 "target_count": 262,
                 "matched_count": 124
             },
@@ -8871,13 +8875,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:48",
-                "checked_epoch": 1797272268.4033341,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.261878,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9910_5_20260515224011_rru7zqqu5j_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -8934,10 +8938,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4459,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1450993,
+                "seconds": 3.1351,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1594838,
                 "target_count": 261,
                 "matched_count": 215
             },
@@ -9383,13 +9387,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:48",
-                "checked_epoch": 1797272268.7059486,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.7822902,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9910_5_20260303091740_kgvw9hnvdo_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -9442,10 +9446,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4751,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1438793,
+                "seconds": 3.1162,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1604513,
                 "target_count": 234,
                 "matched_count": 192
             },
@@ -9873,13 +9877,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:48",
-                "checked_epoch": 1797272268.877948,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.8463883,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9960_5_20260303091640_7crm2x8r6t_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -9933,10 +9937,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.5393,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1412721,
+                "seconds": 3.1187,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1603247,
                 "target_count": 238,
                 "matched_count": 195
             },
@@ -10388,13 +10392,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:48",
-                "checked_epoch": 1797272268.716358,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.8552582,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9960_5_20260515221451_ngmckxaa0x_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -10452,10 +10456,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4415,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1452854,
+                "seconds": 3.1508,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1586900,
                 "target_count": 265,
                 "matched_count": 218
             },
@@ -10886,13 +10890,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:49",
-                "checked_epoch": 1797272269.3504424,
+                "checked_at": "2026-12-16 00:21:58",
+                "checked_epoch": 1797351718.3885345,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9980_5_20260303091540_01hiffd2kn_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -10972,10 +10976,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4544,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1447432,
+                "seconds": 3.1327,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1596049,
                 "target_count": 241,
                 "matched_count": 172
             },
@@ -11405,13 +11409,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:49",
-                "checked_epoch": 1797272269.0655706,
+                "checked_at": "2026-12-16 00:21:57",
+                "checked_epoch": 1797351717.8622978,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-G9980_5_20260515220451_4wzltw3zhj_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -11469,10 +11473,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.508,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1425327,
+                "seconds": 3.1397,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1592514,
                 "target_count": 266,
                 "matched_count": 219
             },
@@ -12187,13 +12191,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:49",
-                "checked_epoch": 1797272269.5087712,
+                "checked_at": "2026-12-16 00:21:58",
+                "checked_epoch": 1797351718.460555,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-N9810_5_20260515175741_vpjrb3mv9g_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -12233,10 +12237,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4314,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1457139,
+                "seconds": 3.0976,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1614151,
                 "target_count": 205,
                 "matched_count": 176
             },
@@ -12639,13 +12643,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:49",
-                "checked_epoch": 1797272269.3592167,
+                "checked_at": "2026-12-16 00:21:58",
+                "checked_epoch": 1797351718.4516077,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-N9810_5_20260515180201_9og4yokeof_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -12662,10 +12666,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4706,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1440655,
+                "seconds": 3.1157,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1604776,
                 "target_count": 194,
                 "matched_count": 188
             },
@@ -13087,13 +13091,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:49",
-                "checked_epoch": 1797272269.6816232,
+                "checked_at": "2026-12-16 00:21:58",
+                "checked_epoch": 1797351718.4482083,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-N9860_5_20260515180221_gn1tl89omv_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -13110,10 +13114,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4638,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1443515,
+                "seconds": 3.0973,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1614335,
                 "target_count": 199,
                 "matched_count": 193
             },
@@ -13527,13 +13531,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:50",
-                "checked_epoch": 1797272270.1229482,
+                "checked_at": "2026-12-16 00:21:58",
+                "checked_epoch": 1797351718.9889877,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-N9860_5_20260515182211_n2iormrvhk_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -13574,10 +13578,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.445,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1451358,
+                "seconds": 3.0963,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1614806,
                 "target_count": 212,
                 "matched_count": 182
             },
@@ -13891,8 +13895,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:50",
-                "checked_epoch": 1797272270.1701202,
+                "checked_at": "2026-12-16 00:21:59",
+                "checked_epoch": 1797351719.0355732,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S731U_3_20261116180001_lznvtj9o65_fac.zip.enc4",
@@ -13988,7 +13992,7 @@
                 "3024bfddbcb226ead19adaddb7927bf1": "S731USQS9BZF9/S731UOYN9BZF9/S731USQS9BZF9"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -14304,13 +14308,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:50",
-                "checked_epoch": 1797272270.1814644,
+                "checked_at": "2026-12-16 00:21:59",
+                "checked_epoch": 1797351719.2864847,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9010_5_20261124161431_4weaot9j77_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -14321,12 +14325,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4962,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1430120,
+                "status": "exhausted",
+                "candidates": 3692144,
+                "seconds": 2.3177,
+                "resumed": true,
+                "candidates_total": 8692144,
+                "candidates_per_second": 1593038,
                 "target_count": 262,
                 "matched_count": 260
             },
@@ -14859,13 +14863,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:50",
-                "checked_epoch": 1797272270.3199232,
+                "checked_at": "2026-12-16 00:21:59",
+                "checked_epoch": 1797351719.1309521,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9010_5_20261124154840_d911bwev0r_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -14893,12 +14897,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4836,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1435283,
+                "status": "exhausted",
+                "candidates": 3692144,
+                "seconds": 2.2942,
+                "resumed": true,
+                "candidates_total": 8692144,
+                "candidates_per_second": 1609303,
                 "target_count": 250,
                 "matched_count": 231
             },
@@ -15476,13 +15480,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:50",
-                "checked_epoch": 1797272270.7280934,
+                "checked_at": "2026-12-16 00:21:59",
+                "checked_epoch": 1797351719.5891366,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S901B_5_20261117144131_4n5aobnqko_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -15626,10 +15630,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4191,
+                "seconds": 3.1037,
                 "resumed": true,
-                "candidates_total": 10000000,
-                "candidates_per_second": 1462360,
+                "candidates_total": 15000000,
+                "candidates_per_second": 1610975,
                 "target_count": 438,
                 "matched_count": 305
             },
@@ -16268,13 +16272,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:50",
-                "checked_epoch": 1797272270.820107,
+                "checked_at": "2026-12-16 00:21:59",
+                "checked_epoch": 1797351719.6944137,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S901N_5_20261120112511_440lqpwu3a_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -16304,12 +16308,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4092,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1466605,
+                "status": "exhausted",
+                "candidates": 2354864,
+                "seconds": 1.4474,
+                "resumed": true,
+                "candidates_total": 7354864,
+                "candidates_per_second": 1626979,
                 "target_count": 310,
                 "matched_count": 289
             },
@@ -16873,13 +16877,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:51",
-                "checked_epoch": 1797272271.407782,
+                "checked_at": "2026-12-16 00:21:59",
+                "checked_epoch": 1797351719.8798764,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9060_5_20261124161340_f22bl025tt_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -16906,12 +16910,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4634,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1443653,
+                "status": "exhausted",
+                "candidates": 3692144,
+                "seconds": 2.2932,
+                "resumed": true,
+                "candidates_total": 8692144,
+                "candidates_per_second": 1610070,
                 "target_count": 249,
                 "matched_count": 231
             },
@@ -17444,13 +17448,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:50",
-                "checked_epoch": 1797272270.8180773,
+                "checked_at": "2026-12-16 00:21:59",
+                "checked_epoch": 1797351719.8132465,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9060_5_20261124154810_066fjlglr7_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -17461,12 +17465,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4618,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1444323,
+                "status": "exhausted",
+                "candidates": 3692144,
+                "seconds": 2.3146,
+                "resumed": true,
+                "candidates_total": 8692144,
+                "candidates_per_second": 1595136,
                 "target_count": 262,
                 "matched_count": 260
             },
@@ -18091,13 +18095,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:51",
-                "checked_epoch": 1797272271.5723438,
+                "checked_at": "2026-12-16 00:22:00",
+                "checked_epoch": 1797351720.2039642,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S906B_5_20261117142821_k9v2aw3m74_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -18242,10 +18246,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.3996,
+                "seconds": 3.0461,
                 "resumed": true,
-                "candidates_total": 10000000,
-                "candidates_per_second": 1470762,
+                "candidates_total": 15000000,
+                "candidates_per_second": 1641426,
                 "target_count": 457,
                 "matched_count": 323
             },
@@ -18878,13 +18882,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:51",
-                "checked_epoch": 1797272271.403641,
+                "checked_at": "2026-12-16 00:22:00",
+                "checked_epoch": 1797351720.300793,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S906N_5_20261120111811_vbeuh8l5as_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -18937,12 +18941,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4109,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1465870,
+                "status": "exhausted",
+                "candidates": 2354864,
+                "seconds": 1.4243,
+                "resumed": true,
+                "candidates_total": 7354864,
+                "candidates_per_second": 1653392,
                 "target_count": 311,
                 "matched_count": 267
             },
@@ -19492,13 +19496,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:51",
-                "checked_epoch": 1797272271.998728,
+                "checked_at": "2026-12-16 00:22:00",
+                "checked_epoch": 1797351720.508996,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9080_5_20261124154610_rx4poci03r_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -19526,12 +19530,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4936,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1431199,
+                "status": "exhausted",
+                "candidates": 3692144,
+                "seconds": 2.3169,
+                "resumed": true,
+                "candidates_total": 8692144,
+                "candidates_per_second": 1593537,
                 "target_count": 258,
                 "matched_count": 239
             },
@@ -20075,13 +20079,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:51",
-                "checked_epoch": 1797272271.40603,
+                "checked_at": "2026-12-16 00:22:00",
+                "checked_epoch": 1797351720.4136746,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9080_5_20261124154940_qa0ovjcb9w_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -20096,12 +20100,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.483,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1435541,
+                "status": "exhausted",
+                "candidates": 3692144,
+                "seconds": 2.3082,
+                "resumed": true,
+                "candidates_total": 8692144,
+                "candidates_per_second": 1599611,
                 "target_count": 269,
                 "matched_count": 263
             },
@@ -20711,13 +20715,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:52",
-                "checked_epoch": 1797272272.033487,
+                "checked_at": "2026-12-16 00:22:00",
+                "checked_epoch": 1797351720.7814314,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S908B_5_20261117143501_630fsaw4k5_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -20861,10 +20865,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4104,
+                "seconds": 3.0593,
                 "resumed": true,
-                "candidates_total": 10000000,
-                "candidates_per_second": 1466119,
+                "candidates_total": 15000000,
+                "candidates_per_second": 1634370,
                 "target_count": 438,
                 "matched_count": 305
             },
@@ -21504,13 +21508,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:52",
-                "checked_epoch": 1797272272.259201,
+                "checked_at": "2026-12-16 00:22:00",
+                "checked_epoch": 1797351720.9086773,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S908N_5_20261120112711_xrhtya2561_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -21541,12 +21545,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4409,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1453106,
+                "status": "exhausted",
+                "candidates": 2354864,
+                "seconds": 1.4272,
+                "resumed": true,
+                "candidates_total": 7354864,
+                "candidates_per_second": 1649964,
                 "target_count": 312,
                 "matched_count": 290
             },
@@ -22046,8 +22050,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:52",
-                "checked_epoch": 1797272272.653364,
+                "checked_at": "2026-12-16 00:22:01",
+                "checked_epoch": 1797351721.0800908,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9110_6_20261119011851_p9yvlm4v5e_fac.zip.enc4",
@@ -22223,7 +22227,7 @@
                 "395d5718f5c7746935daf4d2ba937302": "S9110ZHS8FZI1/S9110OZS8FZI1/S9110ZCS8FZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -22251,12 +22255,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.43,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1457743,
+                "status": "exhausted",
+                "candidates": 1686256,
+                "seconds": 1.0434,
+                "resumed": true,
+                "candidates_total": 6686256,
+                "candidates_per_second": 1616150,
                 "target_count": 185,
                 "matched_count": 168
             },
@@ -22511,8 +22515,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:52",
-                "checked_epoch": 1797272272.246073,
+                "checked_at": "2026-12-16 00:22:01",
+                "checked_epoch": 1797351721.03809,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9110_5_20261119194511_bwbagxnit0_fac.zip.enc4",
@@ -22735,7 +22739,7 @@
                 "48a6bac035250f40778b379ba6aab4cd": "S9110ZCS8FZK2/S9110CHC8FZK2/S9110ZCS8FZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -22747,12 +22751,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4309,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1457365,
+                "status": "exhausted",
+                "candidates": 938624,
+                "seconds": 0.5875,
+                "resumed": true,
+                "candidates_total": 5938624,
+                "candidates_per_second": 1597563,
                 "target_count": 216,
                 "matched_count": 215
             },
@@ -23077,8 +23081,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:52",
-                "checked_epoch": 1797272272.6478534,
+                "checked_at": "2026-12-16 00:22:01",
+                "checked_epoch": 1797351721.380686,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S911B_5_20261117213500_id3gcowhi8_fac.zip.enc4",
@@ -23370,7 +23374,7 @@
                 "27cf3c24008a9ba3be9c4acd37e59ded": "S911BXXSAFZI1/S911BOXMAFZI1/S911BXXSAFZE1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -23446,12 +23450,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4268,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1459074,
+                "status": "exhausted",
+                "candidates": 3023600,
+                "seconds": 1.829,
+                "resumed": true,
+                "candidates_total": 8023600,
+                "candidates_per_second": 1653182,
                 "target_count": 349,
                 "matched_count": 284
             },
@@ -23737,8 +23741,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:52",
-                "checked_epoch": 1797272272.8594728,
+                "checked_at": "2026-12-16 00:22:01",
+                "checked_epoch": 1797351721.511347,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S911N_6_20261117234020_t7acgtzj6f_fac.zip.enc4",
@@ -23988,7 +23992,7 @@
                 "71c577744c9a8dfb796ec3cb6e1a6ed4": "S911NKSS8FZI1/S911NOKR8FZI1/S911NKSS8FZF1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -24024,12 +24028,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4592,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1445433,
+                "status": "exhausted",
+                "candidates": 1686256,
+                "seconds": 1.0562,
+                "resumed": true,
+                "candidates_total": 6686256,
+                "candidates_per_second": 1596500,
                 "target_count": 267,
                 "matched_count": 242
             },
@@ -24241,8 +24245,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:53",
-                "checked_epoch": 1797272273.2520251,
+                "checked_at": "2026-12-16 00:22:01",
+                "checked_epoch": 1797351721.6714342,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9160_6_20261119012021_zktj9v1e6w_fac.zip.enc4",
@@ -24419,7 +24423,7 @@
                 "f63b4b39367c33da01dcaabd8240d0ba": "S9160ZHS8FZI1/S9160OZS8FZI1/S9160ZCS8FZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -24447,12 +24451,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.3955,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1472524,
+                "status": "exhausted",
+                "candidates": 1686256,
+                "seconds": 1.0442,
+                "resumed": true,
+                "candidates_total": 6686256,
+                "candidates_per_second": 1614896,
                 "target_count": 186,
                 "matched_count": 169
             },
@@ -24712,8 +24716,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:53",
-                "checked_epoch": 1797272273.0640347,
+                "checked_at": "2026-12-16 00:22:01",
+                "checked_epoch": 1797351721.6537182,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9160_5_20261119195851_qi6x2dpmfs_fac.zip.enc4",
@@ -24936,7 +24940,7 @@
                 "28e3d9b02b670962d3c69dc4812615ff": "S9160ZCS8FZK2/S9160CHC8FZK2/S9160ZCS8FZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -24954,12 +24958,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4342,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1455959,
+                "status": "exhausted",
+                "candidates": 938624,
+                "seconds": 0.5831,
+                "resumed": true,
+                "candidates_total": 5938624,
+                "candidates_per_second": 1609616,
                 "target_count": 222,
                 "matched_count": 215
             },
@@ -25285,8 +25289,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:53",
-                "checked_epoch": 1797272273.3386395,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.0234842,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S916B_5_20261117213020_x35wz6j2xq_fac.zip.enc4",
@@ -25579,7 +25583,7 @@
                 "0c01d3294d0e9ede6dba370151ea77b1": "S916BXXSAFZI1/S916BOXMAFZI1/S916BXXSAFZE1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -25657,12 +25661,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4017,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1469874,
+                "status": "exhausted",
+                "candidates": 3023600,
+                "seconds": 1.8368,
+                "resumed": true,
+                "candidates_total": 8023600,
+                "candidates_per_second": 1646123,
                 "target_count": 352,
                 "matched_count": 285
             },
@@ -25949,8 +25953,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:53",
-                "checked_epoch": 1797272273.4670458,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.128756,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S916N_6_20261117235631_4hlanmme3v_fac.zip.enc4",
@@ -26200,7 +26204,7 @@
                 "52976b130cbfe752a929ad790a01e29d": "S916NKSS8FZI1/S916NOKR8FZI1/S916NKSS8FZF1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -26239,12 +26243,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4874,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1433743,
+                "status": "exhausted",
+                "candidates": 1686256,
+                "seconds": 1.0526,
+                "resumed": true,
+                "candidates_total": 6686256,
+                "candidates_per_second": 1601945,
                 "target_count": 270,
                 "matched_count": 242
             },
@@ -26456,8 +26460,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:53",
-                "checked_epoch": 1797272273.847925,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.3375213,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9180_6_20261119012411_xuh7e6s8o9_fac.zip.enc4",
@@ -26634,7 +26638,7 @@
                 "f12798c16200a43052ae26951de21fea": "S9180ZHS8FZI1/S9180OZS8FZI1/S9180ZCS8FZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -26662,12 +26666,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4198,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1462067,
+                "status": "exhausted",
+                "candidates": 1686256,
+                "seconds": 1.041,
+                "resumed": true,
+                "candidates_total": 6686256,
+                "candidates_per_second": 1619897,
                 "target_count": 186,
                 "matched_count": 169
             },
@@ -26927,8 +26931,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:53",
-                "checked_epoch": 1797272273.7092164,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.2650356,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9180_5_20261119200321_9s2x8x3bt2_fac.zip.enc4",
@@ -27154,7 +27158,7 @@
                 "9ce1594c532fdd3499d8fd26c737137f": "S9180ZCS8FZK2/S9180CHC8FZK2/S9180ZCS8FZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -27168,12 +27172,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4191,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1462370,
+                "status": "exhausted",
+                "candidates": 938624,
+                "seconds": 0.5875,
+                "resumed": true,
+                "candidates_total": 5938624,
+                "candidates_per_second": 1597624,
                 "target_count": 221,
                 "matched_count": 218
             },
@@ -27507,8 +27511,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:53",
-                "checked_epoch": 1797272273.9720743,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.6063857,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S918B_5_20261117220401_xdak22ksyg_fac.zip.enc4",
@@ -27810,7 +27814,7 @@
                 "eab4e6d5094f9390da2231215c348cfd": "S918BXXSAFZI1/S918BOXMAFZI1/S918BXXSAFZE1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -27892,12 +27896,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.3902,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1474839,
+                "status": "exhausted",
+                "candidates": 3023600,
+                "seconds": 1.8565,
+                "resumed": true,
+                "candidates_total": 8023600,
+                "candidates_per_second": 1628657,
                 "target_count": 365,
                 "matched_count": 294
             },
@@ -28184,8 +28188,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:54",
-                "checked_epoch": 1797272274.057029,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.7324078,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S918N_6_20261117233940_c1nr5cf2k9_fac.zip.enc4",
@@ -28435,7 +28439,7 @@
                 "80f6f5e27888eb501b896eac95759965": "S918NKSS8FZI1/S918NOKR8FZI1/S918NKSS8FZF1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -28472,12 +28476,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4756,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1438591,
+                "status": "exhausted",
+                "candidates": 1686256,
+                "seconds": 1.0626,
+                "resumed": true,
+                "candidates_total": 6686256,
+                "candidates_per_second": 1586842,
                 "target_count": 268,
                 "matched_count": 242
             },
@@ -28678,8 +28682,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:54",
-                "checked_epoch": 1797272274.4514148,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.9235072,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9210_5_20261110015801_9lx0grbttz_fac.zip.enc4",
@@ -28847,7 +28851,7 @@
                 "bc0bbc7b98488ffc1a914e143e096fe9": "S9210ZHS6DZI1/S9210OZS6DZI1/S9210ZCS6DZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -28865,12 +28869,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152688,
+                "seconds": 2.5515,
                 "resumed": false,
                 "candidates_total": 4152688,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1627517,
                 "target_count": 167,
                 "matched_count": 160
             },
@@ -29088,8 +29092,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:54",
-                "checked_epoch": 1797272274.367049,
+                "checked_at": "2026-12-16 00:22:02",
+                "checked_epoch": 1797351722.850527,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9210_4_20261120033620_82srr8hzmq_fac.zip.enc4",
@@ -29278,7 +29282,7 @@
                 "41c78e79526f652e279b91454d844de5": "S9210ZCS6DZK2/S9210CHC6DZK2/S9210ZCS6DZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -29297,12 +29301,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 3554608,
+                "seconds": 2.1986,
                 "resumed": false,
                 "candidates_total": 3554608,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1616737,
                 "target_count": 189,
                 "matched_count": 181
             },
@@ -29631,8 +29635,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:54",
-                "checked_epoch": 1797272274.5760636,
+                "checked_at": "2026-12-16 00:22:03",
+                "checked_epoch": 1797351723.1933281,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S921B_5_20261110171141_5217gvjbt9_fac.zip.enc4",
@@ -29922,7 +29926,7 @@
                 "1011c9c6650b745e49523d675ea63cb5": "S921BXXSHDZI1/S921BOXMHDZI1/S921BXXSHDZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -29958,10 +29962,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4676,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1441900,
+                "seconds": 3.1303,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1597293,
                 "target_count": 305,
                 "matched_count": 282
             },
@@ -30213,8 +30217,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:54",
-                "checked_epoch": 1797272274.6517758,
+                "checked_at": "2026-12-16 00:22:03",
+                "checked_epoch": 1797351723.3211682,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S921N_5_20261110140500_ezlk20pr8n_fac.zip.enc4",
@@ -30433,7 +30437,7 @@
                 "5760bb450e114440769236fb7d302e49": "S921NKSSHDZH3/S921NOKRHDZH3/S921NKSSHDZH3"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -30477,10 +30481,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4912,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1432192,
+                "seconds": 3.104,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1610837,
                 "target_count": 242,
                 "matched_count": 211
             },
@@ -30792,8 +30796,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:54",
-                "checked_epoch": 1797272274.9988072,
+                "checked_at": "2026-12-16 00:22:03",
+                "checked_epoch": 1797351723.6235847,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S921U_5_20261120045121_0i7vgr5rxg_fac.zip.enc4",
@@ -31058,7 +31062,7 @@
                 "55025f175370c28c3794dbcbbcc003f2": "S921USQS6DZI1/S921UOYN6DZI1/S921USQS6DZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -31074,12 +31078,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152624,
+                "seconds": 2.5803,
                 "resumed": false,
                 "candidates_total": 4152624,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1609340,
                 "target_count": 262,
                 "matched_count": 257
             },
@@ -31279,8 +31283,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:55",
-                "checked_epoch": 1797272275.2118063,
+                "checked_at": "2026-12-16 00:22:03",
+                "checked_epoch": 1797351723.807693,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9260_5_20261110014540_kzyxxcg20u_fac.zip.enc4",
@@ -31447,7 +31451,7 @@
                 "c3878d2a928e3e74f3f0b795006ace67": "S9260ZHS6DZI1/S9260OZS6DZI1/S9260ZCS6DZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -31465,12 +31469,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152688,
+                "seconds": 2.5628,
                 "resumed": false,
                 "candidates_total": 4152688,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1620398,
                 "target_count": 166,
                 "matched_count": 159
             },
@@ -31688,8 +31692,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:55",
-                "checked_epoch": 1797272275.106524,
+                "checked_at": "2026-12-16 00:22:03",
+                "checked_epoch": 1797351723.5435243,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9260_4_20261120040550_l4f95jwfcm_fac.zip.enc4",
@@ -31878,7 +31882,7 @@
                 "4dabd19030e59d24ec67b75f293cacd0": "S9260ZCS6DZK2/S9260CHC6DZK2/S9260ZCS6DZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -31898,12 +31902,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 3554608,
+                "seconds": 2.1862,
                 "resumed": false,
                 "candidates_total": 3554608,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1625898,
                 "target_count": 190,
                 "matched_count": 181
             },
@@ -32225,8 +32229,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:55",
-                "checked_epoch": 1797272275.2590473,
+                "checked_at": "2026-12-16 00:22:03",
+                "checked_epoch": 1797351723.921526,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S926B_5_20261110172830_0iuqr7dcbn_fac.zip.enc4",
@@ -32510,7 +32514,7 @@
                 "f40f2a97f7a59d71fe6b98956f1f6068": "S926BXXSHDZI1/S926BOXMHDZI1/S926BXXSHDZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -32539,10 +32543,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.4344,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1455837,
+                "seconds": 3.1273,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1598807,
                 "target_count": 292,
                 "matched_count": 276
             },
@@ -32794,8 +32798,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:55",
-                "checked_epoch": 1797272275.5997992,
+                "checked_at": "2026-12-16 00:22:04",
+                "checked_epoch": 1797351724.1821966,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S926N_5_20261110142201_26t1j3a5xm_fac.zip.enc4",
@@ -33014,7 +33018,7 @@
                 "f279f816a5b18ca5fc4cd7d7a1758b3b": "S926NKSSHDZH3/S926NOKRHDZH3/S926NKSSHDZH3"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -33057,10 +33061,10 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.5537,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1406988,
+                "seconds": 3.1214,
+                "resumed": true,
+                "candidates_total": 10000000,
+                "candidates_per_second": 1601860,
                 "target_count": 241,
                 "matched_count": 211
             },
@@ -33371,8 +33375,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:55",
-                "checked_epoch": 1797272275.700878,
+                "checked_at": "2026-12-16 00:22:04",
+                "checked_epoch": 1797351724.2023504,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S926U_5_20261117180751_x6lg8i02l2_fac.zip.enc4",
@@ -33644,7 +33648,7 @@
                 "25cb5af9b62af30da9bc85989d66bf25": "S926USQS6DZI1/S926UOYN6DZI1/S926USQS6DZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -33659,12 +33663,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152624,
+                "seconds": 2.6257,
                 "resumed": false,
                 "candidates_total": 4152624,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1581525,
                 "target_count": 268,
                 "matched_count": 264
             },
@@ -33868,8 +33872,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:55",
-                "checked_epoch": 1797272275.8613608,
+                "checked_at": "2026-12-16 00:22:04",
+                "checked_epoch": 1797351724.4931793,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9280_5_20261110015441_0x2cvm4c37_fac.zip.enc4",
@@ -34038,7 +34042,7 @@
                 "4701e593b95423b282508adeafc86de9": "S9280ZHS6DZI1/S9280OZS6DZI1/S9280ZCS6DZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -34058,12 +34062,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152688,
+                "seconds": 2.5443,
                 "resumed": false,
                 "candidates_total": 4152688,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1632162,
                 "target_count": 170,
                 "matched_count": 161
             },
@@ -34289,8 +34293,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:55",
-                "checked_epoch": 1797272275.863468,
+                "checked_at": "2026-12-16 00:22:04",
+                "checked_epoch": 1797351724.4131348,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9280_4_20261120043401_wz3w4a4vn7_fac.zip.enc4",
@@ -34486,7 +34490,7 @@
                 "2b398da2bc7e9d794233ae693a980311": "S9280ZCS6DZK2/S9280CHC6DZK2/S9280ZCS6DZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -34504,12 +34508,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 3554608,
+                "seconds": 2.1951,
                 "resumed": false,
                 "candidates_total": 3554608,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1619371,
                 "target_count": 195,
                 "matched_count": 188
             },
@@ -34822,8 +34826,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:56",
-                "checked_epoch": 1797272276.452788,
+                "checked_at": "2026-12-16 00:22:04",
+                "checked_epoch": 1797351724.763817,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S928B_5_20261110175551_8r42e3fkfq_fac.zip.enc4",
@@ -35103,7 +35107,7 @@
                 "c6f3718a8212e33d1689ef1ecaae12b0": "S928BXXS6DZI1/S928BOXM6DZI1/S928BXXS6DZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -35132,12 +35136,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152688,
+                "seconds": 2.6154,
                 "resumed": false,
                 "candidates_total": 4152688,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1587802,
                 "target_count": 290,
                 "matched_count": 272
             },
@@ -35394,8 +35398,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:56",
-                "checked_epoch": 1797272276.426448,
+                "checked_at": "2026-12-16 00:22:04",
+                "checked_epoch": 1797351724.7814474,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S928N_5_20261110133041_6ybnak208p_fac.zip.enc4",
@@ -35619,7 +35623,7 @@
                 "fd2e894832c3f358c2fa9d32fa7aaaee": "S928NKSS6DZH2/S928NOKR6DZH2/S928NKSS6DZE1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -35647,12 +35651,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152816,
+                "seconds": 2.5768,
                 "resumed": false,
                 "candidates_total": 4152816,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1611644,
                 "target_count": 233,
                 "matched_count": 216
             },
@@ -35966,8 +35970,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:56",
-                "checked_epoch": 1797272276.460363,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.0095332,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S928U_5_20261117164220_wfxvtenxe9_fac.zip.enc4",
@@ -36233,7 +36237,7 @@
                 "ce07607dde6ae50b5fc61fe70d085782": "S928USQS6DZI1/S928UOYN6DZI1/S928USQS6DZI1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -36249,12 +36253,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152656,
+                "seconds": 2.5834,
                 "resumed": false,
                 "candidates_total": 4152656,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1607444,
                 "target_count": 263,
                 "matched_count": 258
             },
@@ -36430,8 +36434,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.0081677,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.373556,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9310_4_20261205001900_aa0rguwbzk_fac.zip.enc4",
@@ -36573,7 +36577,7 @@
                 "85aa9b522e59a72fc9daa00bda273c23": "S9310ZHSDCZH1/S9310OZSDCZH1/S9310ZCSDCZH1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -36585,12 +36589,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4576,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1446109,
+                "status": "exhausted",
+                "candidates": 2553912,
+                "seconds": 1.5737,
+                "resumed": true,
+                "candidates_total": 7553912,
+                "candidates_per_second": 1622843,
                 "target_count": 135,
                 "matched_count": 134
             },
@@ -36785,8 +36789,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:56",
-                "checked_epoch": 1797272276.5312893,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.0675814,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9310_3_20261205122521_hf2cbg7wzx_fac.zip.enc4",
@@ -36948,7 +36952,7 @@
                 "159a38dde86c28de9eabc44b6ca2eaa3": "S9310ZCSFCZL1/S9310CHCFCZL1/S9310ZCSFCZK2"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -36960,12 +36964,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4177,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1462966,
+                "status": "exhausted",
+                "candidates": 1282928,
+                "seconds": 0.7831,
+                "resumed": true,
+                "candidates_total": 6282928,
+                "candidates_per_second": 1638327,
                 "target_count": 155,
                 "matched_count": 154
             },
@@ -37237,8 +37241,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.1029081,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.378102,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S931B_1_20261203182821_0z1f4sjyk0_fac.zip.enc4",
@@ -37448,7 +37452,7 @@
                 "fdf35ddfa62633cb284fdfe99daa1704": "S931BXXSCCZH7/S931BOXMCCZH7/S931BXXSCCZH1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -37468,12 +37472,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4585,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1445694,
+                "status": "exhausted",
+                "candidates": 2109552,
+                "seconds": 1.3012,
+                "resumed": true,
+                "candidates_total": 7109552,
+                "candidates_per_second": 1621257,
                 "target_count": 211,
                 "matched_count": 202
             },
@@ -37489,7 +37493,7 @@
         "KOO": {
             "机型": "S25",
             "地区": "韩国",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -37504,6 +37508,7 @@
                 "0266ac7d70a767c7c30e5de296c97b7f",
                 "03e0d0c75bd7f1cb317cb6bfa8c27ef2",
                 "0753db47b9f6ee4caf1aad2f40898834",
+                "0758a609a0735b13998e447b6112928d",
                 "081acba66c67a4ed7e5111801263ad67",
                 "0980421785d0897a7ac492dcf9d5d835",
                 "0a96ee5a6b45f9fa74fe082950e0b31c",
@@ -37518,12 +37523,14 @@
                 "15fbb91d0ace79ac31f43467a4de6a1a",
                 "1b52b546a4ef59cecc809bef7ecab3aa",
                 "1bd1fa0d6b80c087516d39dd96322c53",
+                "1c86c34e2e600dcedc8c18cc331dc97d",
                 "1ec324b1b1d8558d0c8abfcc166280c0",
                 "2212a6a1d59d7f3202278022c8c5fb2b",
                 "223219634107ef40bf2ebfd2750c8dda",
                 "25a247c53d7aeaeead318d996eee0078",
                 "28107248682e07b1827ee856def02818",
                 "29b2f5ad6f802367075c26fbe7c00496",
+                "2bcfefd11a9ce0b77f6438ad21d21896",
                 "2d7042da64f6419cb485e84cfc61a0fd",
                 "2f18254b6dab8ce75dd2883b6efc252b",
                 "2f2c17730c1ad7269c084afe70b51d2b",
@@ -37610,6 +37617,7 @@
                 "8a7a70f9fbdeceee3451eb8f9e52736a",
                 "8cb8a7c9231499c27d4a95aa5a9c08aa",
                 "8e0451a024eb186c782d4660682b7c62",
+                "8f160d790b4e5356817e74ac006359fb",
                 "8f827e47649496c932122fc5bae71ab0",
                 "90540fa2b5e553ec91d9991df690183c",
                 "9279c182ca7602537d601b3100640382",
@@ -37641,6 +37649,7 @@
                 "ac5c545e4b323b606ab3c518c6729aea",
                 "ae92b107c269ec17fea599d047ea61e4",
                 "aec88c10cca4259e57864ce04edf247c",
+                "af2814aa5044f0211245aec1ebf43dba",
                 "b369c000f949c20a5f05384285e888f7",
                 "b3c9177885de41515c1c04863f79e5d9",
                 "b45d79050cf744ebaaafef8229c2a3cc",
@@ -37666,6 +37675,7 @@
                 "cbee65c1181ed493a89169e83db19aac",
                 "cc1d423200e35d21a838e94a15cb7c0f",
                 "cc57c4ca3a3421a4473fffc18bb4c979",
+                "cd1d62a00a7d4fd719685897bf832b68",
                 "cd6f4dd8806bac36ea8914f2389c6c26",
                 "cd91a193272f3d98eaf7678d3eff349f",
                 "cdf4f073516ac7ca2e9ed12708a6b138",
@@ -37714,14 +37724,14 @@
             "解密统计": {
                 "status": "exhausted",
                 "candidates": 244404,
-                "seconds": 0.2474,
+                "seconds": 0.2091,
                 "resumed": false,
                 "candidates_total": 244404,
-                "candidates_per_second": 987959,
-                "target_count": 207,
+                "candidates_per_second": 1168591,
+                "target_count": 213,
                 "matched_count": 0
             },
-            "服务器固件数量": 207,
+            "服务器固件数量": 213,
             "当前已解密数量": 0,
             "解密百分比": "0.00%",
             "当前服务器版本号": {},
@@ -37743,8 +37753,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.0894766,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.608764,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S931N_4_20261204054021_i8q19yup0f_fac.zip.enc4",
@@ -37910,8 +37920,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.6160865,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.9715433,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9360_4_20261205002300_dgubm16g5b_fac.zip.enc4",
@@ -38048,7 +38058,7 @@
                 "a3e98982a5b67f1b7a248ae591651eb9": "S9360ZHSDCZH1/S9360OZSDCZH1/S9360ZCSDCZH1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -38060,12 +38070,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4136,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1464745,
+                "status": "exhausted",
+                "candidates": 2553912,
+                "seconds": 1.5594,
+                "resumed": true,
+                "candidates_total": 7553912,
+                "candidates_per_second": 1637783,
                 "target_count": 130,
                 "matched_count": 129
             },
@@ -38260,8 +38270,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.1456058,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.7066247,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9360_3_20261205122511_4st4vpxvvb_fac.zip.enc4",
@@ -38424,7 +38434,7 @@
                 "2bb26ede854ced26bba4b548a24252bf": "S9360ZCSFCZL1/S9360CHCFCZL1/S9360ZCSFCZK2"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -38436,12 +38446,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4639,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1443459,
+                "status": "exhausted",
+                "candidates": 1282928,
+                "seconds": 0.7849,
+                "resumed": true,
+                "candidates_total": 6282928,
+                "candidates_per_second": 1634482,
                 "target_count": 156,
                 "matched_count": 155
             },
@@ -38702,8 +38712,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.680492,
+                "checked_at": "2026-12-16 00:22:05",
+                "checked_epoch": 1797351725.9762428,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S936B_4_20261204012750_idyndc85zw_fac.zip.enc4",
@@ -38910,7 +38920,7 @@
                 "3820fa539b7cd8f8b2f7c4269b83b169": "S936BXXSCCZH1/S936BOXMCCZH1/S936BXXSCCZH1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -38929,12 +38939,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4851,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1434692,
+                "status": "exhausted",
+                "candidates": 2109552,
+                "seconds": 1.3004,
+                "resumed": true,
+                "candidates_total": 7109552,
+                "candidates_per_second": 1622180,
                 "target_count": 207,
                 "matched_count": 199
             },
@@ -38950,7 +38960,7 @@
         "KOO": {
             "机型": "S25+",
             "地区": "韩国",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -38985,9 +38995,11 @@
                 "12249e7defc9fc03241614b9d6419460",
                 "17a29b151058aa9e768cb817445382fe",
                 "18f670b8d80a19897d1e50869caaba44",
+                "1ab733e0c3a3b91644157ed832a35f64",
                 "1b76975460af730e25392d35162ecaed",
                 "1b9fe90d527033c03ad3b4e3469ea251",
                 "1ba9a728e98ed49d309ec0a541472081",
+                "1c55e94235399f84e44adb5240df5b75",
                 "1e1f59e412f778fbf3327e39a5b3eb62",
                 "204024b09a718c82aaaa72bb04342fdc",
                 "2099a3c116193e90f4bfc191380dcb1e",
@@ -39012,6 +39024,7 @@
                 "38d2f12fc4a185b1dd967dfb8e044647",
                 "391e01a1da18250848752641a0891d0f",
                 "3b6c83485743c53eb0cf04f47e1b3e81",
+                "3d61190e4e8aef8f564a5138e6d762aa",
                 "40ab973ce14177c4f9b696dd5d7b1879",
                 "40ec182b870e448c56a495dd67fd5cd8",
                 "4264938e2c96ddc4e4a6d4e3ee2bca74",
@@ -39062,6 +39075,7 @@
                 "716741ccc7b799ad873608a71c199312",
                 "717af1f2c6133ec33c43353fbc2a258b",
                 "71955dcdbd813deebceeb727f2256b8e",
+                "724733ccbf54f4e6348f5dfd1c937021",
                 "73de70ff07b8064292c481180ab699d1",
                 "75d206dacbc3bb142625b351fdae29e1",
                 "764dfe616b4826d11330e6ab89d2d42b",
@@ -39075,6 +39089,7 @@
                 "83ff5f2d22bee1aaa866377c259f5ee7",
                 "8516f46639d61d94a71e791c850680e2",
                 "859862b61963fe075354c14863f70250",
+                "859baaf2d535d297f15d3943866eaa56",
                 "8691293a34af622c5ac21c767aae7085",
                 "8734f6f8da841e3f6d7bb0fb155db0ca",
                 "8a15cb1286c51ebe5857ee27ee8488e1",
@@ -39165,6 +39180,7 @@
                 "f3406466c33eca3e2a9eb882a0a94357",
                 "f64b81ac00771f3ad9f6fc813539caeb",
                 "fc7dc7357437daf2515aba5aa21be350",
+                "fc999f16127b1ff034e3b45c3ab882a8",
                 "fee298095606811affda675427ff6e28",
                 "feef3c0bc1671d56a9b5cf1ec393721b"
             ],
@@ -39174,14 +39190,14 @@
             "解密统计": {
                 "status": "exhausted",
                 "candidates": 244404,
-                "seconds": 0.2486,
+                "seconds": 0.2091,
                 "resumed": false,
                 "candidates_total": 244404,
-                "candidates_per_second": 983294,
-                "target_count": 206,
+                "candidates_per_second": 1168689,
+                "target_count": 212,
                 "matched_count": 0
             },
-            "服务器固件数量": 206,
+            "服务器固件数量": 212,
             "当前已解密数量": 0,
             "解密百分比": "0.00%",
             "当前服务器版本号": {},
@@ -39203,8 +39219,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.6927233,
+                "checked_at": "2026-12-16 00:22:06",
+                "checked_epoch": 1797351726.1830285,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S936N_4_20261204054700_8d17no7ekd_fac.zip.enc4",
@@ -39350,8 +39366,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:57",
-                "checked_epoch": 1797272277.7756217,
+                "checked_at": "2026-12-16 00:22:06",
+                "checked_epoch": 1797351726.2911117,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9370_3_20261205122531_tce1vz9j4s_fac.zip.enc4",
@@ -39446,7 +39462,7 @@
                 "01311a1546b26d2c6b07da63df7edbee": "S9370ZCSCCZL1/S9370CHCCCZL1/S9370ZCSCCZK2"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -39593,8 +39609,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:58",
-                "checked_epoch": 1797272278.2296252,
+                "checked_at": "2026-12-16 00:22:06",
+                "checked_epoch": 1797351726.587742,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9370_4_20261205003900_8n0dtcc7ge_fac.zip.enc4",
@@ -39676,7 +39692,7 @@
                 "d2e24729a62264c63047ff7dc5fd6ce3": "S9370ZHSACZH1/S9370OZSACZH1/S9370ZCSACZH1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -39861,8 +39877,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:58",
-                "checked_epoch": 1797272278.285373,
+                "checked_at": "2026-12-16 00:22:06",
+                "checked_epoch": 1797351726.7561646,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9380_4_20261205003920_d7x4eh1hlg_fac.zip.enc4",
@@ -40001,7 +40017,7 @@
                 "dcc91c3fc427b812ba3f686603c2100e": "S9380ZHSDCZH1/S9380OZSDCZH1/S9380ZCSDCZH1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -40212,13 +40228,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:58",
-                "checked_epoch": 1797272278.277494,
+                "checked_at": "2026-12-16 00:22:06",
+                "checked_epoch": 1797351726.561176,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9380_3_20261205122411_xuwksk4yaw_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -40234,12 +40250,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4347,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1455739,
+                "status": "exhausted",
+                "candidates": 1282928,
+                "seconds": 0.7835,
+                "resumed": true,
+                "candidates_total": 6282928,
+                "candidates_per_second": 1637400,
                 "target_count": 162,
                 "matched_count": 159
             },
@@ -40660,8 +40676,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:58",
-                "checked_epoch": 1797272278.430468,
+                "checked_at": "2026-12-16 00:22:06",
+                "checked_epoch": 1797351726.870166,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S938B_4_20261204213801_wti9afn4r4_fac.zip.enc4",
@@ -40865,7 +40881,7 @@
                 "0c4eed0a4900fc2a07df34698c50fc3e": "S938BXXSCCZH1/S938BOXMCCZH1/S938BXXSCCZH1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -40884,12 +40900,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4868,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1433959,
+                "status": "exhausted",
+                "candidates": 2109552,
+                "seconds": 1.3028,
+                "resumed": true,
+                "candidates_total": 7109552,
+                "candidates_per_second": 1619255,
                 "target_count": 204,
                 "matched_count": 196
             },
@@ -40905,7 +40921,7 @@
         "KOO": {
             "机型": "S25 Ultra",
             "地区": "韩国",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -40926,11 +40942,13 @@
                 "08f987f1fd10f7fe7b50f8891ffbceb4",
                 "0aa5615fbe2241a52b5af5c064fefd0c",
                 "0d55cad9eebf93327eb6a1d0e2e4aebf",
+                "0d693be07e45c130ca78bbe611ef8088",
                 "0df8615b9177028834e3523d2c14d3f3",
                 "0f86b1f0fd315cc564c8f965eab2860e",
                 "1011c6718de25d8eefd1fcded5cae9fd",
                 "101fac92f8fed3fd9ecc3bfd0433d61d",
                 "10f0ee684c6863bb69065f76268e546b",
+                "11b9c5f12e40eaf5ca7cbe65bb71bbe6",
                 "12ac3cc99ba45010a3eb21c4c8e86d2e",
                 "133f5d50eb8955a08b1ee53cdc65ea38",
                 "142c8c64b521adefea8c03d40c1da5cb",
@@ -40945,6 +40963,7 @@
                 "1fa543b1cab00c1d0153577a6e70ae1a",
                 "2021d86998054f6b69a42f1aa9fba76b",
                 "2448c083bdb8f77ffca3665f8108bd3b",
+                "24bf97f0cabe77d296255ca721e8105d",
                 "255b772345beb5a7dded9f6224c97cfa",
                 "276a17de99d82a01cc1c17ef275dc208",
                 "27b24c7ccaf57b47bc32bbc92eac38b5",
@@ -40983,6 +41002,7 @@
                 "4a41004fa177ea6fea7233ea9fc53d4c",
                 "4a9f4a46e9043176bcaa775cb8b9a1cf",
                 "4cc6976df54146f6317894cbf1d875ed",
+                "4fadec3f51a9c62da5df7773436a67a1",
                 "503862957c635b007ae96186665f3bf7",
                 "519e651ca4f3bb8144f9588ed11a9982",
                 "51c13dd78ea8d1d97cba3cf64d920aaf",
@@ -40994,6 +41014,7 @@
                 "5c98c7c3baaeabe220bc2940c6afd48b",
                 "5d8d016327f2398dcc54ede4217fc4d2",
                 "6111cee27f8c4d41137218ab9786311a",
+                "626ec5bdbebe5c311fe95d9f14ef80e5",
                 "626f18e456830585d97f920bc9edf542",
                 "6388054368e4219d496ca2cdc930464f",
                 "6549ae3bc1710e0001e5630a8465b114",
@@ -41016,6 +41037,7 @@
                 "75d523835f0b771250b39fa34fccbe18",
                 "765c6b425278bd56c30007f4b5d93ce2",
                 "76b31603fe45a41e74a0d764a6587410",
+                "782ec9b10a4197432b6276702833244b",
                 "7980f146e0c4d7dc11267072406a4379",
                 "7ad8419bc068af45f903a8b8dfdb5f52",
                 "7c385362ecc66a6c1a6adb0edd74d01c",
@@ -41039,6 +41061,7 @@
                 "993fcc8dae9da3c9ce720a85f8bb63f5",
                 "999a6833d6df54d7dbabf3a71c607d0d",
                 "9a04396e2c995f589d35f507151d17a0",
+                "9bddf459cbd81df2d8979941792b9cba",
                 "9c9ae2e10eda5ea6259fe85e6b001487",
                 "9ec723614e2c16dcc03c50e0289aec37",
                 "9fad50ad4b1794cf7b067c10133a6287",
@@ -41104,6 +41127,7 @@
                 "e1b50fb837adac5843453604ef7b6c94",
                 "e279e08ab95289bfc40a5ab98e8622c2",
                 "e3f7e55a2365446ce767ef893064e909",
+                "e3ff1e5bea7351cbf9225f9cc8a1a976",
                 "e462ac22c37f4f63a1fb91353ff7e25d",
                 "e51b764b9fc0a25176a29acd7f0c5e1c",
                 "e5f7f8dabcf2e27a3da1791908eadd45",
@@ -41132,14 +41156,14 @@
             "解密统计": {
                 "status": "exhausted",
                 "candidates": 244404,
-                "seconds": 0.2452,
+                "seconds": 0.2095,
                 "resumed": false,
                 "candidates_total": 244404,
-                "candidates_per_second": 996779,
-                "target_count": 209,
+                "candidates_per_second": 1166328,
+                "target_count": 217,
                 "matched_count": 0
             },
-            "服务器固件数量": 209,
+            "服务器固件数量": 217,
             "当前已解密数量": 0,
             "解密百分比": "0.00%",
             "当前服务器版本号": {},
@@ -41161,8 +41185,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:58",
-                "checked_epoch": 1797272278.8432617,
+                "checked_at": "2026-12-16 00:22:07",
+                "checked_epoch": 1797351727.1492703,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S938N_4_20261205033551_vancpi5z8c_fac.zip.enc4",
@@ -41435,8 +41459,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:58",
-                "checked_epoch": 1797272278.8642378,
+                "checked_at": "2026-12-16 00:22:07",
+                "checked_epoch": 1797351727.1791022,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S938U_4_20261205082631_zsp5zergxj_fac.zip.enc4",
@@ -41637,7 +41661,7 @@
                 "c8867f3e64a8b6d1a228c25ba178d421": "S938USQSCCZF9/S938UOYNCCZF9/S938USQSCCZF9"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -41656,12 +41680,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4479,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1450177,
+                "status": "exhausted",
+                "candidates": 2109648,
+                "seconds": 1.3019,
+                "resumed": true,
+                "candidates_total": 7109648,
+                "candidates_per_second": 1620450,
                 "target_count": 201,
                 "matched_count": 193
             },
@@ -41891,8 +41915,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:58",
-                "checked_epoch": 1797272278.8740296,
+                "checked_at": "2026-12-16 00:22:07",
+                "checked_epoch": 1797351727.3493733,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S938U1_4_20261205042820_unhu4y45yj_fac.zip.enc4",
@@ -42060,7 +42084,7 @@
                 "0a93ee5ff6d722c3ef03b0b0ed3cbfe2": "S938U1UESCCZF9/S938U1OYMCCZF9/S938U1UESCCZF9"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -42072,12 +42096,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4602,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1445018,
+                "status": "exhausted",
+                "candidates": 2109648,
+                "seconds": 1.2918,
+                "resumed": true,
+                "candidates_total": 7109648,
+                "candidates_per_second": 1633098,
                 "target_count": 161,
                 "matched_count": 160
             },
@@ -42198,8 +42222,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:59",
-                "checked_epoch": 1797272279.033386,
+                "checked_at": "2026-12-16 00:22:07",
+                "checked_epoch": 1797351727.46258,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9420_1_20261119133611_4ijugyd440_fac.zip.enc4",
@@ -42285,7 +42309,7 @@
                 "d6ef3a14ee15e7234f635262fc2a4b91": "S9420ZCS6AZK3/S9420CHC6AZK3/S9420ZCS6AZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -42297,12 +42321,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 1760336,
+                "seconds": 1.0626,
                 "resumed": false,
                 "candidates_total": 1760336,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1656619,
                 "target_count": 79,
                 "matched_count": 78
             },
@@ -42448,8 +42472,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:59",
-                "checked_epoch": 1797272279.4469235,
+                "checked_at": "2026-12-16 00:22:07",
+                "checked_epoch": 1797351727.7370744,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S942B_2_20261203165801_mt87jsjr3q_fac.zip.enc4",
@@ -42557,7 +42581,7 @@
                 "c8ef763cefca378a3a53b82b36f95acb": "S942BXXS4AZHA/S942BOXM4AZHA/S942BXXS4AZHA"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -42587,12 +42611,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "exhausted",
-                "candidates": 2653384,
-                "seconds": 1.814,
+                "status": "cached",
+                "candidates": 0,
+                "seconds": 0,
                 "resumed": false,
                 "candidates_total": 2653384,
-                "candidates_per_second": 1462753,
+                "candidates_per_second": 0,
                 "target_count": 119,
                 "matched_count": 100
             },
@@ -42708,8 +42732,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:59",
-                "checked_epoch": 1797272279.4663498,
+                "checked_at": "2026-12-16 00:22:07",
+                "checked_epoch": 1797351727.794607,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S942N_2_20261204055200_l71qt75suw_fac.zip.enc4",
@@ -42790,7 +42814,7 @@
                 "bc0b120a0e15b5fbb8cd18f776b57fc1": "S942NKSS4AZHA/S942NOKR4AZHA/S942NKSS4AZG1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -42804,12 +42828,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2653416,
+                "seconds": 1.6507,
                 "resumed": false,
                 "candidates_total": 2653416,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1607480,
                 "target_count": 76,
                 "matched_count": 73
             },
@@ -42825,7 +42849,7 @@
         "ATT": {
             "机型": "S26",
             "地区": "美国",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -42934,12 +42958,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "exhausted",
-                "candidates": 244436,
-                "seconds": 0.2447,
+                "status": "cached",
+                "candidates": 0,
+                "seconds": 0,
                 "resumed": false,
                 "candidates_total": 244436,
-                "candidates_per_second": 998768,
+                "candidates_per_second": 0,
                 "target_count": 93,
                 "matched_count": 0
             },
@@ -42965,8 +42989,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:59",
-                "checked_epoch": 1797272279.460181,
+                "checked_at": "2026-12-16 00:22:07",
+                "checked_epoch": 1797351727.943216,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S942U_2_20261208172131_df2km91gd1_fac.zip.enc4",
@@ -43064,7 +43088,7 @@
             "大版本测试版": "暂无大版本测试版",
             "最新正式版": "S9470ZCS6AZK3/S9470CHC6AZK3/S9470ZCS6AZK1",
             "最新版本号说明": "暂无",
-            "解密百分比": "98.72%",
+            "解密百分比": "98.70%",
             "最新测试版上传时间": "2026-11-19 11:59:48",
             "正式版安卓版本": "16",
             "测试版安卓版本": "暂无测试版",
@@ -43084,8 +43108,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:17:59",
-                "checked_epoch": 1797272279.6308262,
+                "checked_at": "2026-12-16 00:22:08",
+                "checked_epoch": 1797351728.0670743,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9470_1_20261119050141_nlx2ki2up8_fac.zip.enc4",
@@ -43122,7 +43146,6 @@
                 "84dad9ff7f35835d7a4113b30abd70d7": "S9470ZCU0AYLD/S9470CHC0AYLD/S9470ZCU0AYLD",
                 "10c4cb8fa7a9ba281c7c08079fefff27": "S9470ZCU0AYLF/S9470CHC0AYLF/S9470ZCU0AYLF",
                 "6768b74d6752bb6e2b080f2a7c04a365": "S9470ZCU0AYLH/S9470CHC0AYLH/S9470ZCU0AYLH",
-                "11c1619ba3cfdda56da02b6f2dbd5d66": "S9470ZCU0AYLL/S9470CHC0AYLL/S9470ZCU0AYLL",
                 "cce843aae9414a2ed5aa329f7407f697": "S9470ZCU0AYLN/S9470CHC0AYLN/S9470ZCU0AYLN",
                 "3e3c67c384d589efd80ef63155c7d7e5": "S9470ZCU0AYLP/S9470CHC0AYLP/S9470ZCU0AYLP",
                 "d536ab910872d384fe776637caff1225": "S9470ZCU0AYLR/S9470CHC0AYLR/S9470ZCU0AYLR",
@@ -43170,7 +43193,7 @@
                 "9481c534d78ce94312eb99437608fdfa": "S9470ZCS6AZK3/S9470CHC6AZK3/S9470ZCS6AZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -43182,17 +43205,17 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 1760336,
+                "seconds": 1.0611,
                 "resumed": false,
                 "candidates_total": 1760336,
-                "candidates_per_second": 0,
-                "target_count": 78,
-                "matched_count": 77
+                "candidates_per_second": 1658962,
+                "target_count": 77,
+                "matched_count": 76
             },
-            "服务器固件数量": 78,
-            "当前已解密数量": 77,
+            "服务器固件数量": 77,
+            "当前已解密数量": 76,
             "最新服务器正式版": "S9470ZCS6AZK3/S9470CHC6AZK3/S9470ZCS6AZK1",
             "正式版来源": "FOTA",
             "正式版首次发现时间": "2026-12-01 19:25:10",
@@ -43324,8 +43347,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:00",
-                "checked_epoch": 1797272280.0391083,
+                "checked_at": "2026-12-16 00:22:08",
+                "checked_epoch": 1797351728.370416,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S947B_2_20261203172732_ick6zpi8j1_fac.zip.enc4",
@@ -43424,7 +43447,7 @@
                 "9cbd492855d839f1dbf9f060a3e2e65a": "S947BXXS4AZHA/S947BOXM4AZHA/S947BXXS4AZHA"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -43440,12 +43463,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2653384,
+                "seconds": 1.6081,
                 "resumed": false,
                 "candidates_total": 2653384,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1649963,
                 "target_count": 96,
                 "matched_count": 91
             },
@@ -43558,8 +43581,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:00",
-                "checked_epoch": 1797272280.1204524,
+                "checked_at": "2026-12-16 00:22:08",
+                "checked_epoch": 1797351728.3907213,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S947N_2_20261204054620_js2ymkkw7e_fac.zip.enc4",
@@ -43640,7 +43663,7 @@
                 "c211c2fbb82ae6adb9ecce81caecd555": "S947NKSS4AZHA/S947NOKR4AZHA/S947NKSS4AZG1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -43664,12 +43687,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2653416,
+                "seconds": 1.6028,
                 "resumed": false,
                 "candidates_total": 2653416,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1655491,
                 "target_count": 86,
                 "matched_count": 73
             },
@@ -43685,7 +43708,7 @@
         "ATT": {
             "机型": "S26+",
             "地区": "美国",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -43797,12 +43820,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "exhausted",
-                "candidates": 244436,
-                "seconds": 0.2448,
+                "status": "cached",
+                "candidates": 0,
+                "seconds": 0,
                 "resumed": false,
                 "candidates_total": 244436,
-                "candidates_per_second": 998448,
+                "candidates_per_second": 0,
                 "target_count": 96,
                 "matched_count": 0
             },
@@ -43828,8 +43851,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:00",
-                "checked_epoch": 1797272280.0993752,
+                "checked_at": "2026-12-16 00:22:08",
+                "checked_epoch": 1797351728.5222924,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S947U_2_20261208233051_c58m4u8ob6_fac.zip.enc4",
@@ -43950,8 +43973,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:00",
-                "checked_epoch": 1797272280.298909,
+                "checked_at": "2026-12-16 00:22:08",
+                "checked_epoch": 1797351728.6620395,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S9480_1_20261119045321_acx25p4qhz_fac.zip.enc4",
@@ -44040,7 +44063,7 @@
                 "306cc18e21230a21879930fe4b0965ee": "S9480ZCS6AZK3/S9480CHC6AZK3/S9480ZCS6AZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -44052,12 +44075,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 1760368,
+                "seconds": 1.0669,
                 "resumed": false,
                 "candidates_total": 1760368,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1650014,
                 "target_count": 82,
                 "matched_count": 81
             },
@@ -44193,8 +44216,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:00",
-                "checked_epoch": 1797272280.6433418,
+                "checked_at": "2026-12-16 00:22:08",
+                "checked_epoch": 1797351728.9543629,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S948B_2_20261203164111_p47ysj8m3x_fac.zip.enc4",
@@ -44295,7 +44318,7 @@
                 "421fabe3c6bf683364f7b86457d74fc2": "S948BXXS4AZHL/S948BOXM4AZHL/S948BXXS4AZHL"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -44308,12 +44331,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2653480,
+                "seconds": 1.6174,
                 "resumed": false,
                 "candidates_total": 2653480,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1640609,
                 "target_count": 95,
                 "matched_count": 93
             },
@@ -44443,8 +44466,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:00",
-                "checked_epoch": 1797272280.6990738,
+                "checked_at": "2026-12-16 00:22:09",
+                "checked_epoch": 1797351729.029094,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-S948N_2_20261204054351_yd3z8g4eqr_fac.zip.enc4",
@@ -44543,7 +44566,7 @@
                 "568b492f177d62fa7fa19029d3de5022": "S948NKSU4AZHL/S948NOKR4AZHL/S948NKSS4AZG1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -44561,12 +44584,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2653416,
+                "seconds": 1.6113,
                 "resumed": false,
                 "candidates_total": 2653416,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1646718,
                 "target_count": 98,
                 "matched_count": 91
             },
@@ -44582,7 +44605,7 @@
         "ATT": {
             "机型": "S26 Ultra",
             "地区": "美国",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -44705,12 +44728,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "exhausted",
-                "candidates": 244436,
-                "seconds": 0.2583,
+                "status": "cached",
+                "candidates": 0,
+                "seconds": 0,
                 "resumed": false,
                 "candidates_total": 244436,
-                "candidates_per_second": 946173,
+                "candidates_per_second": 0,
                 "target_count": 107,
                 "matched_count": 0
             },
@@ -44736,8 +44759,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:00",
-                "checked_epoch": 1797272280.7329345,
+                "checked_at": "2026-12-16 00:22:09",
+                "checked_epoch": 1797351729.156098,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/911/SM-S948U_2_20261208225341_vqq6qu1sp1_fac.zip.enc4",
@@ -44840,13 +44863,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:01",
-                "checked_epoch": 1797272281.1206236,
+                "checked_at": "2026-12-16 00:22:09",
+                "checked_epoch": 1797351729.2579784,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-T735C_4_20250514093930_pxgfkbj7p5_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -44860,12 +44883,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4443360,
+                "seconds": 2.764,
                 "resumed": false,
                 "candidates_total": 4443360,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1607590,
                 "target_count": 66,
                 "matched_count": 61
             },
@@ -45010,13 +45033,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:01",
-                "checked_epoch": 1797272281.2584584,
+                "checked_at": "2026-12-16 00:22:09",
+                "checked_epoch": 1797351729.567318,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-T870_4_20240813094301_xkq0unlf69_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -45034,12 +45057,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 210000,
+                "seconds": 0.2236,
                 "resumed": false,
                 "candidates_total": 210000,
-                "candidates_per_second": 0,
+                "candidates_per_second": 939035,
                 "target_count": 52,
                 "matched_count": 43
             },
@@ -45156,13 +45179,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:01",
-                "checked_epoch": 1797272281.3237216,
+                "checked_at": "2026-12-16 00:22:09",
+                "checked_epoch": 1797351729.6085494,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-T870_4_20240807153141_x5b3vrvf3t_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -45213,12 +45236,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 210000,
+                "seconds": 0.2211,
                 "resumed": false,
                 "candidates_total": 210000,
-                "candidates_per_second": 0,
+                "candidates_per_second": 949788,
                 "target_count": 77,
                 "matched_count": 35
             },
@@ -45456,13 +45479,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:01",
-                "checked_epoch": 1797272281.7800815,
+                "checked_at": "2026-12-16 00:22:09",
+                "checked_epoch": 1797351729.8609507,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-T970_4_20240806145731_a2eo4i7gex_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -45504,12 +45527,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 226800,
+                "seconds": 0.2417,
                 "resumed": false,
                 "candidates_total": 226800,
-                "candidates_per_second": 0,
+                "candidates_per_second": 938234,
                 "target_count": 195,
                 "matched_count": 162
             },
@@ -45870,13 +45893,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:01",
-                "checked_epoch": 1797272281.343641,
+                "checked_at": "2026-12-16 00:22:09",
+                "checked_epoch": 1797351729.7474694,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-T970_4_20240819152140_5m4y1rhlxn_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -46196,19 +46219,20 @@
                 "b7ee5a85ae0f1a925d3a85afec839675": "W9023ZCUAIZJ8/W9023CHCAIZJ8/W9023ZCUAIZJ8",
                 "cd6ad67850553ff3811ad9217aedd8d7": "W9023ZCUAIZJ9/W9023CHCAIZJ9/W9023ZCUAIZJ9",
                 "a72b181c4c366b445ffd0a7e183cad44": "W9023ZCUAIZJA/W9023CHCAIZJA/W9023ZCUAIZJA",
-                "6c709325c2f51d952dc9018eef0bde82": "W9023ZCSAIZK1/W9023CHCAIZK1/W9023ZCSAIZK1"
+                "6c709325c2f51d952dc9018eef0bde82": "W9023ZCSAIZK1/W9023CHCAIZK1/W9023ZCSAIZK1",
+                "682b82f3fd8ec5ec3fbe68e26cac8fd1": "W9023ZCSAIZL2/W9023CHCAIZL2/W9023ZCSAIZL2"
             },
             "大版本测试版": "暂无大版本测试版",
             "最新正式版": "W9023ZCSAIZK1/W9023CHCAIZK1/W9023ZCSAIZK1",
-            "最新版本号说明": "暂无",
-            "解密百分比": "92.38%",
-            "最新测试版上传时间": "2026-11-26 01:49:10",
+            "最新版本号说明": "2026年12月第2个常规更新测试版",
+            "解密百分比": "92.45%",
+            "最新测试版上传时间": "2026-12-16 00:27:07",
             "正式版安卓版本": "16",
-            "测试版安卓版本": "暂无测试版",
+            "测试版安卓版本": "16",
             "地区": "国行",
             "机型": "心系天下 W23",
-            "解密数量": 131,
-            "常规更新测试版": "暂无常规测试版",
+            "解密数量": 132,
+            "常规更新测试版": "W9023ZCSAIZL2/W9023CHCAIZL2/W9023ZCSAIZL2",
             "最新固件下载": {
                 "status": "available",
                 "source": "samsung_fus",
@@ -46221,13 +46245,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:01",
-                "checked_epoch": 1797272281.959915,
+                "checked_at": "2026-12-16 00:22:10",
+                "checked_epoch": 1797351730.1564195,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-W9023_5_20261125172910_n4vbxsihhu_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -46246,15 +46270,15 @@
             "解密统计": {
                 "status": "bounded",
                 "candidates": 5000000,
-                "seconds": 3.373,
+                "seconds": 3.0213,
                 "resumed": false,
                 "candidates_total": 5000000,
-                "candidates_per_second": 1482360,
-                "target_count": 105,
-                "matched_count": 97
+                "candidates_per_second": 1654896,
+                "target_count": 106,
+                "matched_count": 98
             },
-            "服务器固件数量": 105,
-            "当前已解密数量": 97,
+            "服务器固件数量": 106,
+            "当前已解密数量": 98,
             "当前服务器版本号": {
                 "14956cc75119d87a62836ec6a8b61a3e": "W9023ZCU0AVG1/W9023CHC0AVG1/W9023ZCU0AVG1",
                 "d40aad88f7f983076bab4d7cb5adc7a9": "W9023ZCU0AVG3/W9023CHC0AVG3/W9023ZCU0AVG3",
@@ -46352,11 +46376,12 @@
                 "b7ee5a85ae0f1a925d3a85afec839675": "W9023ZCUAIZJ8/W9023CHCAIZJ8/W9023ZCUAIZJ8",
                 "cd6ad67850553ff3811ad9217aedd8d7": "W9023ZCUAIZJ9/W9023CHCAIZJ9/W9023ZCUAIZJ9",
                 "a72b181c4c366b445ffd0a7e183cad44": "W9023ZCUAIZJA/W9023CHCAIZJA/W9023ZCUAIZJA",
-                "6c709325c2f51d952dc9018eef0bde82": "W9023ZCSAIZK1/W9023CHCAIZK1/W9023ZCSAIZK1"
+                "6c709325c2f51d952dc9018eef0bde82": "W9023ZCSAIZK1/W9023CHCAIZK1/W9023ZCSAIZK1",
+                "682b82f3fd8ec5ec3fbe68e26cac8fd1": "W9023ZCSAIZL2/W9023CHCAIZL2/W9023ZCSAIZL2"
             },
             "最新服务器正式版": "W9023ZCSAIZK1/W9023CHCAIZK1/W9023ZCSAIZK1",
             "正式版来源": "FOTA",
-            "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
+            "测试版安卓版本依据": "根据 FOTA 正式版同代分支推断，非测试服务器确认",
             "已记录FUS领先版本": "",
             "正式版首次发现时间": "2026-12-15 02:18:05"
         }
@@ -46530,8 +46555,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:01",
-                "checked_epoch": 1797272281.9344509,
+                "checked_at": "2026-12-16 00:22:10",
+                "checked_epoch": 1797351730.2103295,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-W9024_5_20261120043411_bq3hv1srsv_fac.zip.enc4",
@@ -46650,7 +46675,7 @@
                 "70051f5deb94637a0dc495e77288f643": "W9024ZCS9GZK2/W9024CHC9GZK2/W9024ZCS9GZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -46669,12 +46694,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4315,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1457085,
+                "status": "exhausted",
+                "candidates": 2354864,
+                "seconds": 1.4452,
+                "resumed": true,
+                "candidates_total": 7354864,
+                "candidates_per_second": 1629471,
                 "target_count": 119,
                 "matched_count": 111
             },
@@ -46821,8 +46846,8 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:02",
-                "checked_epoch": 1797272282.2374616,
+                "checked_at": "2026-12-16 00:22:10",
+                "checked_epoch": 1797351730.3711016,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-W9025_4_20261119203041_ciehs0ukdd_fac.zip.enc4",
@@ -46913,7 +46938,7 @@
                 "24466003bb7432156e988f82963b2ff4": "W9025ZCS4DZK2/W9025CHC4DZK2/W9025ZCS4DZK1"
             },
             "测试版安卓版本依据": "没有高于正式版的已解密当前测试固件",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -46926,12 +46951,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 2665984,
+                "seconds": 1.614,
                 "resumed": false,
                 "candidates_total": 2665984,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1651785,
                 "target_count": 85,
                 "matched_count": 83
             },
@@ -47122,13 +47147,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:02",
-                "checked_epoch": 1797272282.456681,
+                "checked_at": "2026-12-16 00:22:10",
+                "checked_epoch": 1797351730.4946883,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X700_5_20261116171051_di9w3ijmox_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -47440,13 +47465,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:02",
-                "checked_epoch": 1797272282.5749278,
+                "checked_at": "2026-12-16 00:22:10",
+                "checked_epoch": 1797351730.7436562,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X710_5_20261120021241_833mxxw8yb_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -47761,13 +47786,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:02",
-                "checked_epoch": 1797272282.6615682,
+                "checked_at": "2026-12-16 00:22:10",
+                "checked_epoch": 1797351730.7961879,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X710_5_20261109210621_6g2w48eehn_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -47791,12 +47816,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 268800,
+                "seconds": 0.2897,
                 "resumed": false,
                 "candidates_total": 268800,
-                "candidates_per_second": 0,
+                "candidates_per_second": 927856,
                 "target_count": 148,
                 "matched_count": 135
             },
@@ -48103,13 +48128,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:02",
-                "checked_epoch": 1797272282.839956,
+                "checked_at": "2026-12-16 00:22:10",
+                "checked_epoch": 1797351730.937668,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X800_5_20261116171201_jvbspo3w4m_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -48128,12 +48153,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 382200,
+                "seconds": 0.4024,
                 "resumed": false,
                 "candidates_total": 382200,
-                "candidates_per_second": 0,
+                "candidates_per_second": 949798,
                 "target_count": 128,
                 "matched_count": 118
             },
@@ -48407,13 +48432,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:03",
-                "checked_epoch": 1797272283.0692525,
+                "checked_at": "2026-12-16 00:22:11",
+                "checked_epoch": 1797351731.1096654,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X800_5_20261110011550_9fhpza0z8m_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -48459,12 +48484,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 382200,
+                "seconds": 0.4037,
                 "resumed": false,
                 "candidates_total": 382200,
-                "candidates_per_second": 0,
+                "candidates_per_second": 946683,
                 "target_count": 126,
                 "matched_count": 89
             },
@@ -48718,13 +48743,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:03",
-                "checked_epoch": 1797272283.1875577,
+                "checked_at": "2026-12-16 00:22:11",
+                "checked_epoch": 1797351731.36224,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X810_5_20261120025521_ekd73j03eo_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -49021,13 +49046,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:03",
-                "checked_epoch": 1797272283.3028462,
+                "checked_at": "2026-12-16 00:22:11",
+                "checked_epoch": 1797351731.444489,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X810_5_20261109220941_dxji1ehwta_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -49049,12 +49074,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 268800,
+                "seconds": 0.2837,
                 "resumed": false,
                 "candidates_total": 268800,
-                "candidates_per_second": 0,
+                "candidates_per_second": 947524,
                 "target_count": 128,
                 "matched_count": 117
             },
@@ -49290,13 +49315,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:03",
-                "checked_epoch": 1797272283.4383826,
+                "checked_at": "2026-12-16 00:22:11",
+                "checked_epoch": 1797351731.5383866,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X820_4_20261119215011_map24kplyb_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -49527,13 +49552,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:03",
-                "checked_epoch": 1797272283.6763766,
+                "checked_at": "2026-12-16 00:22:11",
+                "checked_epoch": 1797351731.7135372,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X820_5_20261112062140_y9zc2oy9xo_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -49547,12 +49572,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 382200,
+                "seconds": 0.4033,
                 "resumed": false,
                 "candidates_total": 382200,
-                "candidates_per_second": 0,
+                "candidates_per_second": 947649,
                 "target_count": 101,
                 "matched_count": 98
             },
@@ -49836,13 +49861,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:03",
-                "checked_epoch": 1797272283.7891529,
+                "checked_at": "2026-12-16 00:22:11",
+                "checked_epoch": 1797351731.9654005,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X900_5_20261116164650_s85s8tc76d_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -49860,12 +49885,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 382200,
+                "seconds": 0.4041,
                 "resumed": false,
                 "candidates_total": 382200,
-                "candidates_per_second": 0,
+                "candidates_per_second": 945841,
                 "target_count": 149,
                 "matched_count": 140
             },
@@ -50186,13 +50211,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:03",
-                "checked_epoch": 1797272283.896807,
+                "checked_at": "2026-12-16 00:22:12",
+                "checked_epoch": 1797351732.0232165,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X900_5_20261109203421_0fz3jeb2la_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -50222,12 +50247,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 382200,
+                "seconds": 0.4034,
                 "resumed": false,
                 "candidates_total": 382200,
-                "candidates_per_second": 0,
+                "candidates_per_second": 947556,
                 "target_count": 110,
                 "matched_count": 89
             },
@@ -50515,13 +50540,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:04",
-                "checked_epoch": 1797272284.024767,
+                "checked_at": "2026-12-16 00:22:12",
+                "checked_epoch": 1797351732.1039798,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X906C_5_20261116163920_68zuhu70sc_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -50533,12 +50558,12 @@
             ],
             "公共标记": [],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4159,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1463753,
+                "status": "exhausted",
+                "candidates": 1748320,
+                "seconds": 1.0659,
+                "resumed": true,
+                "candidates_total": 6748320,
+                "candidates_per_second": 1640245,
                 "target_count": 154,
                 "matched_count": 151
             },
@@ -50861,13 +50886,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:04",
-                "checked_epoch": 1797272284.2680604,
+                "checked_at": "2026-12-16 00:22:12",
+                "checked_epoch": 1797351732.3132691,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X910_5_20261120025441_a6t79t0ol2_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -51183,13 +51208,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:04",
-                "checked_epoch": 1797272284.6340523,
+                "checked_at": "2026-12-16 00:22:12",
+                "checked_epoch": 1797351732.5463436,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X910_5_20261109210751_nd4eomgb90_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -51213,12 +51238,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 268800,
+                "seconds": 0.2861,
                 "resumed": false,
                 "candidates_total": 268800,
-                "candidates_per_second": 0,
+                "candidates_per_second": 939519,
                 "target_count": 144,
                 "matched_count": 131
             },
@@ -51516,13 +51541,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:04",
-                "checked_epoch": 1797272284.6505485,
+                "checked_at": "2026-12-16 00:22:12",
+                "checked_epoch": 1797351732.6093175,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X916C_5_20261120030511_61v6obuews_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -51535,12 +51560,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 4152784,
+                "seconds": 2.5223,
                 "resumed": false,
                 "candidates_total": 4152784,
-                "candidates_per_second": 0,
+                "candidates_per_second": 1646431,
                 "target_count": 82,
                 "matched_count": 80
             },
@@ -51745,13 +51770,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:04",
-                "checked_epoch": 1797272284.6190193,
+                "checked_at": "2026-12-16 00:22:12",
+                "checked_epoch": 1797351732.68707,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X920_4_20261119221401_wwkcdy1j2m_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -51981,13 +52006,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:04",
-                "checked_epoch": 1797272284.88466,
+                "checked_at": "2026-12-16 00:22:12",
+                "checked_epoch": 1797351732.9054801,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X920_5_20261112062130_cctxxao9fo_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -51999,12 +52024,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "cached",
-                "candidates": 0,
-                "seconds": 0,
+                "status": "exhausted",
+                "candidates": 382200,
+                "seconds": 0.4039,
                 "resumed": false,
                 "candidates_total": 382200,
-                "candidates_per_second": 0,
+                "candidates_per_second": 946385,
                 "target_count": 99,
                 "matched_count": 98
             },
@@ -52223,13 +52248,13 @@
                 "encrypted": true,
                 "requires_auth": true,
                 "direct_download": false,
-                "checked_at": "2026-12-15 02:18:05",
-                "checked_epoch": 1797272285.2537541,
+                "checked_at": "2026-12-16 00:22:13",
+                "checked_epoch": 1797351733.1379476,
                 "error": null
             },
             "最新固件下载链接": "https://cloud-neofussvr.samsungmobile.com/NF_SmartDownloadBinaryForMass.do?file=/neofus/910/SM-X926C_4_20261119221331_rlm8wzqzmv_fac.zip.enc4",
             "测试版下载状态": "not_provided_by_public_fota",
-            "上次检查时间": "2026-12-15 02:23:22",
+            "上次检查时间": "2026-12-16 00:27:07",
             "抓取状态": {
                 "stable": "ok",
                 "test": "ok"
@@ -52243,12 +52268,12 @@
                 "d77ea9576c3dce257b4b6ed7d5c9f1f6a495022e592d5b5b35a7450dfa052a13"
             ],
             "解密统计": {
-                "status": "bounded",
-                "candidates": 5000000,
-                "seconds": 3.4531,
-                "resumed": false,
-                "candidates_total": 5000000,
-                "candidates_per_second": 1447977,
+                "status": "exhausted",
+                "candidates": 776408,
+                "seconds": 0.4842,
+                "resumed": true,
+                "candidates_total": 5776408,
+                "candidates_per_second": 1603544,
                 "target_count": 61,
                 "matched_count": 58
             },
@@ -52321,5 +52346,5 @@
             "正式版首次发现时间": "2026-12-01 19:25:10"
         }
     },
-    "上次更新时间": "2026-12-15 02:23:22"
+    "上次更新时间": "2026-12-16 00:27:07"
 }

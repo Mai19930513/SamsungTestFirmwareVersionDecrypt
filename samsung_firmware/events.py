@@ -35,10 +35,33 @@ def fus_ahead_version(record):
     return ""
 
 
+def fota_update(record, previous, attach_download=True):
+    """Notify only a newer FOTA release than the saved baseline, never backfill."""
+    earlier = normalize_version(previous.get("最新正式版", ""))
+    current = normalize_version(record.get("最新正式版", ""))
+    if record.get("抓取状态", {}).get("stable") != "ok" or not newer_release(current, earlier):
+        return None
+    update = {"earlier": earlier, "current": current, "source": "FOTA",
+              "rule": "fota_update", "discovered_at": now_text()}
+    download = public_download(record.get("最新固件下载"))
+    if (attach_download and download.get("status") == "available" and download.get("url")
+            and same_release(download.get("version", ""), current)):
+        update["url"] = download["url"]
+    return update
+
+
 def render_message(event, *, header=None):
     lines = ([header] if header is not None else
              ["三星固件更新", f"{event['name']} · {event['model']} · {event['region']}"])
     entities = []
+    fota = event.get("fota")
+    if fota:
+        if header is None:
+            lines.extend(["", "正式版更新"])
+        lines.extend([f"原正式版：{fota['earlier'].split('/')[0]}",
+                      f"最新正式版：{fota['current'].split('/')[0]}",
+                      f"脚本发现时间：{fota['discovered_at']} · 来源：{fota['source']}"])
+        append_links(lines, entities, event, fota)
     stable = event.get("stable")
     if stable:
         if header is None:
@@ -46,25 +69,29 @@ def render_message(event, *, header=None):
         lines.extend([f"FOTA 当前正式版：{stable['earlier'].split('/')[0]}",
                       f"FUS 版本：{stable['current'].split('/')[0]}",
                       f"脚本发现时间：{stable['discovered_at']} · 来源：{stable['source']}"])
-        links = []
-        if stable.get("url"):
-            links.append(("下载地址", stable["url"]))
-        links.append(("更新说明", f"https://doc.samsungmobile.com/{event['model']}/{event['region']}/doc.html"))
-        offset = len(("\n".join(lines) + "\n").encode("utf-16-le")) // 2
-        labels = []
-        for label, url in links:
-            if labels:
-                offset += len(" · ")
-            length = len(label.encode("utf-16-le")) // 2
-            entities.append({"type": "text_link", "offset": offset, "length": length, "url": url})
-            labels.append(label)
-            offset += length
-        lines.append(" · ".join(labels))
+        append_links(lines, entities, event, stable)
     versions = {version.split("/")[0] for version in event.get("versions", [])}
     if versions:
         lines.extend(["", f"新增测试固件解密结果：{len(versions)} 个版本"])
         lines.extend(sorted(versions, key=lambda v: (version_key(v), v), reverse=True))
     return {"text": "\n".join(lines), "entities": entities}
+
+
+def append_links(lines, entities, event, update):
+    links = []
+    if update.get("url"):
+        links.append(("下载地址", update["url"]))
+    links.append(("更新说明", f"https://doc.samsungmobile.com/{event['model']}/{event['region']}/doc.html"))
+    offset = len(("\n".join(lines) + "\n").encode("utf-16-le")) // 2
+    labels = []
+    for label, url in links:
+        if labels:
+            offset += len(" · ")
+        length = len(label.encode("utf-16-le")) // 2
+        entities.append({"type": "text_link", "offset": offset, "length": length, "url": url})
+        labels.append(label)
+        offset += length
+    lines.append(" · ".join(labels))
 
 
 def render_event(event):
@@ -86,6 +113,7 @@ def firmware_events(old_data, data, pairs):
         if changed:
             record["正式版首次发现时间"] = now_text()
         refresh_test_fields(record)
+        fota = fota_update(record, previous, attach_download)
         stable = None
         ahead = fus_ahead_version(record)
         seen = normalize_version(previous.get("已记录FUS领先版本", ""))
@@ -105,11 +133,14 @@ def firmware_events(old_data, data, pairs):
                 stable["url"] = download["url"]
         known = {normalize_version(v) for v in previous.get("版本号", {}).values()}
         versions = [v for v in test_candidates(record) if normalize_version(v) not in known] if previous or initial else []
-        if not stable and not versions:
+        if not fota and not stable and not versions:
             continue
         event = {"schema": 2, "kind": "firmware", "model": model, "region": region,
                  "name": record.get("机型", model), "stable": stable, "versions": versions}
         keys = [model, region, "fus_ahead_fota" if stable else "", ahead if stable else "", *sorted(versions)]
+        if fota:
+            event["fota"] = fota
+            keys.extend(["fota_update", fota["current"]])
         event["id"] = hashlib.sha256("\0".join(keys).encode()).hexdigest()
         event["text"] = render_event(event)
         events.append(event)

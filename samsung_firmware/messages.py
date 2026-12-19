@@ -44,7 +44,7 @@ def split_message(text, entities=(), limit=3900):
     return messages
 
 
-TITLES = {"test": "三星新增内测固件", "stable": "三星 FUS 新版本上线"}
+TITLES = {"test": "三星新增内测固件", "fota": "三星正式版更新", "stable": "三星 FUS 新版本上线"}
 
 
 def device_label(event, index):
@@ -56,7 +56,7 @@ def digest_blocks(entries, target, group_target, *, group_stable=True):
     selected = sorted((entry for entry in entries if target in entry["targets"]),
                       key=lambda entry: (entry["model"], entry["region"]))
     blocks = []
-    for kind in ("test", "stable"):
+    for kind in TITLES:
         index = 0
         for entry in selected:
             if kind == "test":
@@ -66,11 +66,17 @@ def digest_blocks(entries, target, group_target, *, group_stable=True):
                     continue
                 index += 1
                 message = {"text": "\n".join([device_label(entry, index), *versions]), "entities": []}
+            elif kind == "fota":
+                if not entry.get("fota"):
+                    continue
+                index += 1
+                message = render_message({**entry, "stable": None, "versions": []},
+                                         header=device_label(entry, index))
             else:
                 if not entry.get("stable") or (target == group_target and not group_stable):
                     continue
                 index += 1
-                message = render_message({**entry, "versions": []}, header=device_label(entry, index))
+                message = render_message({**entry, "fota": None, "versions": []}, header=device_label(entry, index))
             blocks.append({"entry": entry["id"], "kind": kind, **message})
     return blocks
 

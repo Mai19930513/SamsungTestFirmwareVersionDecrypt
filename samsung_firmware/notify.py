@@ -88,6 +88,11 @@ def enqueue(settings, events, group_id=None):
             queue[event["id"]] = pending
         else:
             pending["versions"] = sorted(set(pending.get("versions", [])) | set(event.get("versions", [])))
+            if event.get("fota"):
+                previous_fota = pending.get("fota")
+                pending["fota"] = deepcopy(event["fota"])
+                if previous_fota:
+                    pending["fota"]["earlier"] = previous_fota["earlier"]
             if event.get("stable"):
                 pending["stable"] = deepcopy(event["stable"])
         pending["members"].append(event["id"])
@@ -125,6 +130,21 @@ def revalidate_stable(event, record):
     return True
 
 
+def revalidate_fota(event, record):
+    """Keep a queued official update only while FOTA still confirms that release."""
+    update = event.get("fota")
+    if not update:
+        return True
+    if record is None or record.get("抓取状态", {}).get("stable") != "ok":
+        return False
+    current = normalize_version(record.get("最新正式版", ""))
+    if not current:
+        return False
+    if not same_release(update["current"], current):
+        event["fota"] = None
+    return True
+
+
 def prepare_digest(queue, token, recipients, group_id, data, last_sent, cooldown):
     """Freeze all due updates together, keeping per-recipient delivery progress."""
     now = time.time()
@@ -140,12 +160,14 @@ def prepare_digest(queue, token, recipients, group_id, data, last_sent, cooldown
             event["suppressed_at"] = now
             continue
         record = (data or {}).get(event["model"], {}).get(event["region"])
-        if not revalidate_stable(event, record) or completed(event):
+        stable_ready = revalidate_stable(event, record)
+        fota_ready = revalidate_fota(event, record)
+        if not stable_ready or not fota_ready or completed(event):
             continue
         if record is not None:
             active = set(test_candidates(record))
             event["versions"] = [v for v in event.get("versions", []) if v in active]
-        if not event.get("versions") and not event.get("stable"):
+        if not event.get("versions") and not event.get("stable") and not event.get("fota"):
             event["suppressed_at"] = now
             continue
         pair = pair_key(event)
@@ -161,6 +183,9 @@ def prepare_digest(queue, token, recipients, group_id, data, last_sent, cooldown
     entries = [{field: deepcopy(event[field])
                 for field in ("id", "model", "region", "name", "versions", "stable", "targets")}
                for event in selected]
+    for entry, event in zip(entries, selected):
+        if event.get("fota"):
+            entry["fota"] = deepcopy(event["fota"])
     digest = {"schema": 3, "kind": "firmware_digest", "id": selected[0]["id"],
               "created_at": min(event["created_at"] for event in selected), "started_at": now,
               "members": [member for event in selected for member in event["members"]],
@@ -173,37 +198,46 @@ def prepare_digest(queue, token, recipients, group_id, data, last_sent, cooldown
 
 
 def revalidate_digest(event, data):
-    """Remove obsolete FUS fragments without dropping other updates on that page."""
+    """Remove obsolete release fragments without dropping other updates on that page."""
     waiting, changed = set(), False
     # Digests frozen before group FUS support must retain their test-only layout.
     group_stable = event.get("group_stable", False)
     for entry in event["entries"]:
+        record = (data or {}).get(entry["model"], {}).get(entry["region"])
+        if entry.get("fota"):
+            probe = {"fota": deepcopy(entry["fota"])}
+            if not revalidate_fota(probe, record):
+                waiting.add((entry["id"], "fota"))
+            elif probe["fota"] != entry["fota"]:
+                entry["fota"] = probe["fota"]
+                changed = True
         if not entry.get("stable"):
             continue
-        record = (data or {}).get(entry["model"], {}).get(entry["region"])
         probe = {**entry, "stable": deepcopy(entry["stable"]),
                  "targets": {key: count for key, count in event["targets"].items()
                              if key in entry["targets"] and (group_stable or key != event["group_target"])}}
         if not revalidate_stable(probe, record):
-            waiting.add(entry["id"])
+            waiting.add((entry["id"], "stable"))
             continue
         stable = None if probe.get("suppressed_at") else probe["stable"]
         if stable != entry["stable"]:
             entry["stable"] = stable
             changed = True
     if changed:
-        valid = {entry["id"] for entry in event["entries"] if entry.get("stable")}
+        valid = {(entry["id"], kind) for entry in event["entries"]
+                 for kind in ("fota", "stable") if entry.get(kind)}
         for key, count in event["targets"].items():
             if not count:
                 event["pages"][key] = digest_pages(event["entries"], key, event["group_target"],
                                                   group_stable=group_stable)
             else:
                 # Retain the page positions already acknowledged by Telegram.
-                # Only remove obsolete FUS blocks from the remaining pages.
+                # Only remove obsolete release blocks from the remaining pages.
                 for index in range(count, len(event["pages"][key])):
                     event["pages"][key][index] = [block for block in event["pages"][key][index]
-                                                if block["kind"] != "stable" or block["entry"] in valid]
-        if not any(entry.get("stable") or entry.get("versions") for entry in event["entries"]):
+                                                if block["kind"] not in ("fota", "stable")
+                                                or (block["entry"], block["kind"]) in valid]
+        if not any(entry.get("fota") or entry.get("stable") or entry.get("versions") for entry in event["entries"]):
             event["suppressed_at"] = time.time()
     return waiting
 
@@ -241,9 +275,11 @@ def notify(settings, group_id=None, data=None):
                 # Finish already-started schema-2 messages using their original
                 # layout so saved chunk offsets still refer to the same content.
                 record = (data or {}).get(event["model"], {}).get(event["region"])
-                if not revalidate_stable(event, record):
+                stable_ready = revalidate_stable(event, record)
+                fota_ready = revalidate_fota(event, record)
+                if not stable_ready or not fota_ready:
                     continue
-                if not event.get("stable") and not event.get("versions"):
+                if not event.get("fota") and not event.get("stable") and not event.get("versions"):
                     event["suppressed_at"] = time.time()
             atomic_json(path, queue, private=True)
             if completed(event) or not event.get("started_at") or time.time() < event.get("retry_at", 0):
@@ -264,7 +300,7 @@ def notify(settings, group_id=None, data=None):
                     content = {**event, "stable": None} if recipient == group_id else event
                     chunks = split_message(**render_message(content))
                 for index in range(event["targets"][key], len(chunks)):
-                    if digest and any(block["kind"] == "stable" and block["entry"] in waiting
+                    if digest and any((block["entry"], block["kind"]) in waiting
                                       for block in pages[index]):
                         finished = False
                         break

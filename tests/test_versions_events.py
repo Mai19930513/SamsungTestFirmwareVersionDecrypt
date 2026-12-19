@@ -97,17 +97,23 @@ class VersionTests(unittest.TestCase):
         new['当前服务器版本号'] = {}
         self.assertEqual(events(record(), new), [])
 
-    def test_fota_update_and_rollback_are_silent(self):
-        self.assertEqual(events(record(), record(stable=NEW_TEST)), [])
+    def test_fota_update_notifies_and_rollback_is_silent(self):
+        result = events(record(), record(stable=NEW_TEST))
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]['fota']['earlier'], STABLE)
+        self.assertEqual(result[0]['fota']['current'], NEW_TEST)
+        self.assertIsNone(result[0]['stable'])
         self.assertEqual(events(record(stable=NEW_TEST), record()), [])
 
-    def test_s948n_already_released_firmware_is_silent(self):
+    def test_s948n_fota_update_is_not_misreported_as_fus_ahead(self):
         old = 'S948NKSS4BZIG/S948NOKR4BZIG/S948NKSU4BZI9'
         latest = 'S948NKSU5BZJB/S948NOKR5BZJB/S948NKSU5BZJB'
         item = fus_record(stable=latest, fus=latest + '/' + latest.split('/')[0])
         result = firmware_events({'SM-S948N': {'KOO': record(stable=old)}},
                                  {'SM-S948N': {'KOO': item}}, [('SM-S948N', 'KOO')])
-        self.assertEqual(result, [])
+        self.assertEqual(result[0]['fota']['current'], latest)
+        self.assertIsNone(result[0]['stable'])
+        self.assertEqual(events(item, deepcopy(item)), [])
         self.assertEqual(item['最新服务器正式版'], latest)
         self.assertEqual(item['正式版来源'], 'FOTA')
 
@@ -162,7 +168,9 @@ class VersionTests(unittest.TestCase):
         self.assertEqual(events(failed, recovered), [])
         caught_up = deepcopy(recovered)
         caught_up['最新正式版'] = NEW_TEST
-        self.assertEqual(events(recovered, caught_up), [])
+        result = events(recovered, caught_up)
+        self.assertEqual(result[0]['fota']['current'], NEW_TEST)
+        self.assertIsNone(result[0]['stable'])
         rolled_back = deepcopy(caught_up)
         rolled_back['最新正式版'] = STABLE
         self.assertEqual(events(caught_up, rolled_back), [])

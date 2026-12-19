@@ -15,8 +15,8 @@
 | --- | --- |
 | `FW_STATE_KEY` | 默认必填，64 个十六进制字符，用于 AES-256-GCM 加密运行状态 |
 | `TG_BOT_TOKEN` | Telegram 机器人 Token |
-| `TG_USER_ID` | 可选个人数字 ID，接收内测及 FUS 上线消息；需先向机器人发起对话 |
-| `TG_CHAT_ID` | 可选群组 ID，接收内测及 FUS 上线消息；仅数据库缺失时读入并保存，机器人须在群内且有发送权限 |
+| `TG_USER_ID` | 可选个人数字 ID，接收内测、正式版更新及 FUS 上线消息；需先向机器人发起对话 |
+| `TG_CHAT_ID` | 可选群组 ID，接收内测、正式版更新及 FUS 上线消息；仅数据库缺失时读入并保存，机器人须在群内且有发送权限 |
 | `FW_MYSQL_HOST` | 云数据库主机，兼容旧 Secret `HOST` |
 | `FW_MYSQL_USER` | 云数据库用户，兼容 `DBUSER` |
 | `FW_MYSQL_PASSWORD` | 云数据库密码，兼容 `PASSWORD` |
@@ -46,10 +46,10 @@ python -c 'import secrets; print(secrets.token_hex(32))'
 | `FW_PERSIST_STATE` | `true` | 是否跨次保存加密状态；关闭后本地数据库和待发送/补传队列随 runner 丢失 |
 | `FW_STATE_RETENTION_DAYS` | `30` | 加密 artifact 保留天数，公共仓库可设 1–90，受仓库策略限制 |
 | `FW_NOTIFICATIONS` | 自动 | 有 Token 且有个人或群组 ID Secret 时开启；设 `false` 可关闭全部通知 |
-| `FW_NOTIFY_GROUPS` | `true` | 群组接收内测及 FUS 上线消息；设 `false` 可单独关闭群组 |
+| `FW_NOTIFY_GROUPS` | `true` | 群组接收内测、正式版更新及 FUS 上线消息；设 `false` 可单独关闭群组 |
 | `FW_NOTIFY_BATCH_SECONDS` | `300` | 合并窗口秒数，到期由下一轮扫描发送 |
 | `FW_NOTIFY_COOLDOWN_SECONDS` | `1800` | 同机型/地区最小发送间隔秒数 |
-| `FW_NOTIFY_INITIAL` | `false` | 是否通知首次发现的现有正式版 |
+| `FW_NOTIFY_INITIAL` | `false` | 首次扫描是否通知内测及 FUS 领先版本；FOTA 正式版始终不补发已有更新 |
 | `FW_NOTIFY_DOWNLOAD_LINK` | `true` | 正式版消息是否附加同版本的 FUS 地址 |
 | `FW_DOWNLOAD_CACHE_HOURS` | `0` | 第一阶段每次检查 FUS，避免错过先于手机 OTA 的服务器上架 |
 | `FW_IO_WORKERS` / `FW_CPU_WORKERS` | `8` / `2` | 网络并发与解码进程数 |
@@ -69,7 +69,7 @@ python -c 'import secrets; print(secrets.token_hex(32))'
 ## 每次运行的流程
 
 1. 安装依赖，按仓库及分支恢复最近一份加密状态。
-2. `full` 模式先运行快速元数据查询，将严格高于 FOTA 正式版的 FUS 上线消息加入合并队列，再运行限时解码和更新日志。第二阶段临时复用 24 小时内的成功 FUS 查询，减少同一轮重复请求；版本变化仍会重新查询。`metadata` 模式只运行一次元数据查询。
+2. `full` 模式先运行快速元数据查询，将相对已保存基线的新 FOTA 正式版和严格高于 FOTA 的 FUS 上线消息加入合并队列，再运行限时解码和更新日志。已经记录的正式版不补发，之后检测到的新版本才通知。第二阶段临时复用 24 小时内的成功 FUS 查询，减少同一轮重复请求；版本变化仍会重新查询。`metadata` 模式只运行一次元数据查询。
 3. `local` 保存 SQLite；`cloud` 保存 MySQL；`both` 先写 SQLite 再写云端。云失败时，待补传队列随加密状态一起保留。
 4. 使用 SQLite backup API 生成独立快照，将数据库、Telegram 队列、云同步队列压缩后加密，上传独立 artifact。不会打包整个工作目录、`.env`、设备标识、FUS 会话或数据库连接密码。
 5. 只提交七个公开 JSON、Markdown、日志文件。部分 FOTA/云同步失败仍先保存可用结果，再将任务标记为失败，方便发现问题。
@@ -90,7 +90,7 @@ GitHub 的 `local` 指本轮 runner 的 SQLite。跨次持久化由加密 artifa
 
 仅监控正式版、解码测试版并保存进度：创建 **Secret `FW_STATE_KEY`** 即可，其余默认使用本地 SQLite 和加密 artifact。填写位置：仓库 Settings → Secrets and variables → Actions → Secrets。状态密钥生成命令见上文。
 
-需要 Telegram 通知时，创建 **Secret `TG_BOT_TOKEN`**，并按需创建 **`TG_USER_ID`（个人）和/或 `TG_CHAT_ID`（群组）**。个人与群组均接收内测及 FUS 上线消息；仅群组通知无需个人 ID。`TG_CHAT_ID` 会在数据库缺失时迁移入库，已有数据库配置优先。机器人必须在群内并具有发送权限。配置 Token 和任一种接收人 Secret 后自动启用通知；如果群组仅保存在数据库、未保留任何接收人 Secret，需显式设置 Variable `FW_NOTIFICATIONS=true`。`FW_NOTIFY_GROUPS=false` 可单独关闭群组，`FW_NOTIFICATIONS=false` 可关闭全部通知。
+需要 Telegram 通知时，创建 **Secret `TG_BOT_TOKEN`**，并按需创建 **`TG_USER_ID`（个人）和/或 `TG_CHAT_ID`（群组）**。个人与群组均接收内测、正式版更新及 FUS 上线消息；仅群组通知无需个人 ID。`TG_CHAT_ID` 会在数据库缺失时迁移入库，已有数据库配置优先。机器人必须在群内并具有发送权限。配置 Token 和任一种接收人 Secret 后自动启用通知；如果群组仅保存在数据库、未保留任何接收人 Secret，需显式设置 Variable `FW_NOTIFICATIONS=true`。`FW_NOTIFY_GROUPS=false` 可单独关闭群组，`FW_NOTIFICATIONS=false` 可关闭全部通知。
 
 需要云数据库时，再创建 **Secrets `FW_MYSQL_HOST`、`FW_MYSQL_USER`、`FW_MYSQL_PASSWORD`、`FW_MYSQL_DATABASE`**，并在 **Variables** 设置 `FW_STORAGE=both` 或 `cloud`、正确的 `FW_MYSQL_PORT`。私有证书才需要 `FW_MYSQL_CA_PEM`。Secret 与 Variable 是两个标签页；普通执行参数放 Variables。
 

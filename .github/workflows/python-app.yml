@@ -214,7 +214,7 @@ jobs:
             printf -- '- 扫描模式：`%s`\n' "$FW_SCAN_MODE"
             printf -- '- 扫描退出码：`%s`（0 完成，2 FOTA 部分失败，3 云端补传待处理）\n' "${SCAN_RESULT:-未运行}"
             printf -- '- 状态恢复 / 打包 / 上传：`%s` / `%s` / `%s`\n' "$STATE_RESTORE" "$STATE_PACK" "$STATE_UPLOAD"
-            printf -- '- 通知总开关：`%s`；群组开关：`%s`（个人与群组均支持内测及 FUS 上线汇总）；下载地址需要 FUS 会话认证。\n' "$FW_NOTIFICATIONS" "$FW_NOTIFY_GROUPS"
+            printf -- '- 通知总开关：`%s`；群组开关：`%s`（个人与群组均支持内测、正式版更新及 FUS 上线汇总）；下载地址需要 FUS 会话认证。\n' "$FW_NOTIFICATIONS" "$FW_NOTIFY_GROUPS"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: 写入解码进度摘要
